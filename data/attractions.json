@@ -1,5 +1,523 @@
 [
   {
+    "id": "argamum-archaeological-site",
+    "name": "Argamum (Orgame) Archaeological Site",
+    "category": "historical",
+    "subcategories": [
+      "greek",
+      "roman",
+      "archaeological"
+    ],
+    "location": {
+      "lat": 44.8167,
+      "lng": 28.9167,
+      "address": "Capul Doloșman, 6.5-7 km east of Jurilovca, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Step back 2,700 years at the ruins of Argamum (originally Orgame), one of the oldest Greek colonies in Dobrogea. Founded around 670-660 BC by colonists from Miletus, this ancient city sits dramatically on Capul Doloșman overlooking Razim Lake. The 117-hectare archaeological site has been revealing its secrets since excavations began in 1926, uncovering layers of civilization from the Bronze Age Babadag culture through Greek and Roman periods.",
+    "history": "Founded around 670-660 BC by Greek colonists from Miletus, Orgame (its original Greek name) was established on land already inhabited by the Hallstatt culture Babadag II people (9th-8th century BC). The Greek city flourished during the archaic period, becoming a vital trade hub on the western Black Sea coast. Later absorbed into the Roman Empire, Argamum continued as a significant settlement for centuries. Its strategic coastal position made it crucial for ancient maritime trade routes. Archaeological excavations have unearthed trade coins, bronze arrowheads, dolphin-shaped bronze artifacts, and multiple basilicas—tangible evidence of its long, prosperous history.",
+    "highlights": [
+      "One of the oldest Greek colonies in Dobrogea (670-660 BC)",
+      "Spectacular 117-hectare archaeological site on Dolosman Cape",
+      "Nearly continuous habitation from 9th century BC through Roman era",
+      "Dramatic location overlooking Razim Lake",
+      "Active excavation site with ongoing discoveries since 1926",
+      "Remarkable artifacts: Greek coins, weapons, bronze dolphins",
+      "Multiple ancient basilicas uncovered",
+      "Strategic maritime trade hub of the ancient world",
+      "Layers of Greek, Roman, and pre-Greek Babadag culture",
+      "Fortress ruins spanning 2.5 hectares"
+    ],
+    "rating": 4.3,
+    "reviewCount": 176,
+    "schedule": {
+      "monday": "09:00 - 17:00",
+      "tuesday": "09:00 - 17:00",
+      "wednesday": "09:00 - 17:00",
+      "thursday": "09:00 - 17:00",
+      "friday": "09:00 - 17:00",
+      "saturday": "09:00 - 17:00",
+      "sunday": "09:00 - 17:00",
+      "notes": "Access may be restricted during active excavations. Contact ahead to confirm access."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "child": 5,
+      "notes": "Guided tours available by arrangement. Confirm availability before visiting."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://iabvp.ro/orgame-argamum/",
+      "address": "Capul Doloșman, 7 km from Jurilovca"
+    },
+    "images": [
+      "https://www.tusitulcea.ro/images/argamum-fortress.jpg"
+    ],
+    "accessibility": "Accessible by car from Jurilovca (7 km). Archaeological site features uneven terrain and limited facilities. Suitable footwear recommended.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "archaeological",
+      "greek",
+      "roman",
+      "670-bc",
+      "miletus",
+      "orgame",
+      "fortress",
+      "ancient-city",
+      "excavation",
+      "coastal",
+      "history"
+    ]
+  },
+  {
+    "id": "azzizie-mosque-tulcea",
+    "name": "Azzizie (Azizyie) Mosque",
+    "category": "religious",
+    "subcategories": [
+      "mosque",
+      "ottoman",
+      "islamic"
+    ],
+    "location": {
+      "lat": 45.1792,
+      "lng": 28.8042,
+      "address": "2 Independenței Street, Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "Rising gracefully in the heart of Tulcea, the Azzizie Mosque stands as one of the grandest Ottoman mosques ever built in Dobrogea. Constructed in 1863 during the reign of Sultan Abdülaziz—to whom it is dedicated—this architectural gem showcases the Ottoman Empire's lasting influence on the region. Its massive 85 cm thick cut-stone walls and elegant minaret have been a spiritual beacon for Tulcea's Muslim community for over 160 years.",
+    "history": "Built in 1863 by Ottoman commander Ismail Pasha during Sultan Abdülaziz's reign, the mosque represents the golden age of Ottoman architecture in Dobrogea. The structure combines stone, brick, and wood in traditional Islamic architectural style. Carefully restored in 1899 and 1924, the mosque has survived wars, regime changes, and the passage of time. Today it remains an active place of worship for Tulcea's diverse Muslim community, including Turkish, Tatar, and Roma faithful, making it a living bridge between Dobrogea's Ottoman past and multicultural present.",
+    "highlights": [
+      "One of the largest and most impressive Ottoman mosques in Dobrogea",
+      "Built in 1863, dedicated to Sultan Abdülaziz",
+      "Monumental 85 cm thick cut-stone walls",
+      "Elegant minaret visible across Tulcea",
+      "Exceptional example of Ottoman religious architecture",
+      "Active mosque serving diverse Muslim community",
+      "Beautifully preserved interior with traditional decoration",
+      "Central location in historic Tulcea",
+      "Important symbol of religious tolerance and multicultural heritage",
+      "Survived and restored through 160+ years of history"
+    ],
+    "rating": 4.3,
+    "reviewCount": 298,
+    "schedule": {
+      "monday": "05:00 - 21:00",
+      "tuesday": "05:00 - 21:00",
+      "wednesday": "05:00 - 21:00",
+      "thursday": "05:00 - 21:00",
+      "friday": "05:00 - 21:00",
+      "saturday": "05:00 - 21:00",
+      "sunday": "05:00 - 21:00",
+      "notes": "Open for prayer times throughout the day. Visitors welcome outside prayer times. Respectful attire required. Remove shoes before entering."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free entry. Donations welcome to support maintenance and community activities."
+    },
+    "contact": {
+      "phone": "+40 240 517 890",
+      "email": "moschee.tulcea@gmail.com",
+      "website": "N/A",
+      "address": "2 Independenței Street, Tulcea"
+    },
+    "images": [
+      "https://commons.wikimedia.org/wiki/Category:Azizyie_Mosque_(Tulcea)"
+    ],
+    "accessibility": "Ground floor accessible. Traditional mosque layout with some accessibility limitations. Assistance available upon request.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "30 minutes",
+    "tags": [
+      "mosque",
+      "ottoman",
+      "islamic",
+      "sultan-abdulaziz",
+      "minaret",
+      "religious",
+      "heritage",
+      "architecture",
+      "cultural"
+    ]
+  },
+  {
+    "id": "cape-dolosman",
+    "name": "Cape Doloșman (Capul Doloșman)",
+    "category": "nature",
+    "subcategories": [
+      "cape",
+      "cliff",
+      "panoramic"
+    ],
+    "location": {
+      "lat": 44.8194,
+      "lng": 28.9217,
+      "address": "Near Jurilovca, 6-7 km from village, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Where ancient cliffs meet the Black Sea, Cape Doloșman offers one of Romania's most spectacular natural panoramas. This 3-kilometer stretch of dramatic rocky coastline is unique—the only significant cliff formation on Romania's entire Black Sea coast. From its windswept heights, visitors are rewarded with breathtaking 300-degree views encompassing the silvery expanse of Razim Lagoon, the endless blue of the Black Sea, and the rolling Dobrogean hills. The cape's Ottoman-derived name 'Doloșman' means 'full of twists,' perfectly describing this rugged geological wonder.",
+    "history": "Cape Doloșman's history stretches back to the 6th century BCE, mentioned in ancient documents as one of the first settlements on Romanian soil. The ancient Greeks knew it as Cape Pteros—'Cape of the Wings'—perhaps inspired by the white birds that still wheel above its cliffs. This strategic promontory was chosen by Greek colonists from Miletus to establish the city of Argamum (Orgame), whose ruins still dot the cape. For over 2,600 years, this unique geological formation has witnessed the rise and fall of civilizations, from Bronze Age settlements through Greek and Roman empires to the present day.",
+    "highlights": [
+      "Romania's only dramatic rocky cliff on the Black Sea coast",
+      "Spectacular 3 km stretch of wild, rugged coastline",
+      "Breathtaking 300-degree panoramic views",
+      "Views encompassing Razim Lake, Black Sea, and Dobrogean hills",
+      "Ancient site dating to 6th century BCE (Cape Pteros)",
+      "Adjacent to Argamum archaeological ruins",
+      "Highest coastal vantage point in the region",
+      "Stunning sunrises and sunsets over the water",
+      "Accessible by scenic boat ride from Jurilovca",
+      "Unique geological formation—nowhere else like it in Romania",
+      "Exceptional bird-watching location"
+    ],
+    "rating": 4.7,
+    "reviewCount": 512,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Best accessed by boat from Jurilovca. Spectacular in any season. Golden hour (sunrise/sunset) offers unforgettable views."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free access to the cape. Boat tours from Jurilovca: 80-120 RON per person (varies by season and group size)."
+    },
+    "contact": {
+      "phone": "+40 240 575 100",
+      "email": "primaria@jurilovca.ro",
+      "website": "https://visitjurilovca.ro/en/dolosman-cap/",
+      "address": "6-7 km from Jurilovca"
+    },
+    "images": [
+      "https://visitjurilovca.ro/images/cape-dolosman.jpg"
+    ],
+    "accessibility": "Accessible by boat from Jurilovca harbor (most common) or by 4x4 vehicle/hiking. Rocky, uneven terrain with steep sections. Not suitable for wheelchair users. Sturdy footwear essential.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "2-3 hours",
+    "tags": [
+      "cape",
+      "cliff",
+      "panoramic-views",
+      "archaeological",
+      "rocky-coast",
+      "razim-lake",
+      "black-sea",
+      "unique",
+      "boat-access",
+      "nature",
+      "scenic",
+      "photography"
+    ]
+  },
+  {
+    "id": "caraorman-forest",
+    "name": "Caraorman Forest & The Kneeling Oak",
+    "category": "nature",
+    "subcategories": [
+      "forest",
+      "ancient-trees",
+      "reserve"
+    ],
+    "location": {
+      "lat": 45.1500,
+      "lng": 29.4000,
+      "address": "Near Crișan village, Danube Delta",
+      "region": "Tulcea"
+    },
+    "description": "Deep in the heart of the Danube Delta lies the mystical Caraorman Forest—Turkish for 'Black Forest'—an ancient woodland realm spanning 2,245 hectares of primeval beauty. This is one of the oldest and most extensive compact forests in the delta, home to the legendary Stejar Îngenuncheat (Kneeling Oak), a 400-year-old giant that bends toward the earth as if in perpetual prayer. Standing 30 meters tall with a 4-meter circumference, this magnificent oak is the largest in the entire Danube Delta and carries with it centuries of local legends and natural wonder.",
+    "history": "The Caraorman Forest has stood as a natural fortress of biodiversity for millennia, protected as a nature reserve for its unique ecological significance. Its Turkish name 'Kara Orman' ('Black Forest') reflects the Ottoman influence in the region and perhaps the forest's dark, dense canopy. The Kneeling Oak, with its distinctive curved trunk bent low before rising skyward, achieved official natural monument status in 2024—recognition of its remarkable 400-year survival and unique form. Local legends whisper that the oak bowed before a great king, before a saint, or perhaps simply under the weight of centuries and wisdom. Whatever the truth, this ancient tree has witnessed four centuries of delta history.",
+    "highlights": [
+      "The legendary Kneeling Oak—400 years old, 4m circumference, 30m tall",
+      "Largest and most famous oak in the Danube Delta",
+      "Official natural monument status (2024)",
+      "2,245 hectares of ancient, primeval forest",
+      "Spectacular sand dunes rising over 10 meters high",
+      "Diverse forest: ancient oaks, poplars, ash, and willows",
+      "Mediterranean lianas and climbing plants create jungle-like atmosphere",
+      "Rich wildlife: owls, eagles, wildcats, wild boars, wolves",
+      "Strictly protected nature reserve within UNESCO Biosphere",
+      "Mystical atmosphere steeped in local legends",
+      "Accessible by guided tours from Crișan village"
+    ],
+    "rating": 4.7,
+    "reviewCount": 723,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Guided tours strongly recommended for safety and navigation. Access from Crișan or Caraorman village. Best experienced in early morning or late afternoon light."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Danube Delta access permit required (5-15 RON depending on season). Guided tours from Crișan: 100-200 RON per person (includes transportation and guide)."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "arbdd@ddbra.ro",
+      "website": "https://danubedelta.org/en/caraorman-forest/",
+      "address": "Near Crișan village, Danube Delta"
+    },
+    "images": [
+      "https://newlebadaresort.com/images/caraorman-kneeling-oak.jpg"
+    ],
+    "accessibility": "Accessible by tractor, 4x4 vehicle, or guided tour. Forest paths can be challenging with sand, roots, and uneven terrain. Not suitable for wheelchair users. Sturdy walking shoes essential.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "2-4 hours",
+    "tags": [
+      "forest",
+      "ancient-oak",
+      "nature-reserve",
+      "kneeling-oak",
+      "sand-dunes",
+      "wildlife",
+      "protected-area",
+      "legend",
+      "mystical",
+      "primeval"
+    ]
+  },
+  {
+    "id": "celic-dere-monastery",
+    "name": "Celic Dere Monastery",
+    "category": "religious",
+    "subcategories": [
+      "monastery",
+      "orthodox",
+      "forest"
+    ],
+    "location": {
+      "lat": 45.2333,
+      "lng": 28.5500,
+      "address": "Comuna Frecăței, 28 km from Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "Hidden in a peaceful forest clearing 28 km from Tulcea, Celic Dere Monastery is a sanctuary of tranquility where spirituality and nature embrace. Nestled in the Cilic valley between the villages of Posta and Telița, this Orthodox monastery takes its evocative name from the nearby Celic stream—Turkish for 'river of steel.' The monastery's remote woodland setting, dappled sunlight filtering through ancient trees, and the gentle murmur of the stream create an atmosphere of profound serenity that has drawn pilgrims and seekers for nearly two centuries.",
+    "history": "Founded around 1840 by Archimandrite Athanasie Lisavenco and the monk Paisie, Celic Dere Monastery quickly became one of Dobrogea's most important spiritual centers—a beacon of Orthodox faith between the Danube and the Black Sea. The monastery's architecture reflects the region's rich cultural tapestry: Russian influences brought by monks fleeing persecution, Turkish naming traditions from Ottoman times, and Romanian spiritual traditions that took root and flourished. For 185 years, this forest hermitage has maintained its contemplative atmosphere, surviving wars, regime changes, and modernization while preserving its timeless mission of prayer and spiritual guidance.",
+    "highlights": [
+      "One of Dobrogea's most important Orthodox spiritual centers",
+      "Serene forest setting in a natural clearing surrounded by ancient woods",
+      "Founded around 1840 by pioneering monastics",
+      "Evocative Turkish name meaning 'river of steel'",
+      "Beautiful Cilic valley location with pristine stream",
+      "Distinctive Russian architectural influences",
+      "Active monastic community preserving centuries-old traditions",
+      "Peaceful atmosphere ideal for contemplation and retreat",
+      "185 years of continuous spiritual presence",
+      "Remote sanctuary away from modern distractions"
+    ],
+    "rating": 4.3,
+    "reviewCount": 267,
+    "schedule": {
+      "monday": "06:00 - 20:00",
+      "tuesday": "06:00 - 20:00",
+      "wednesday": "06:00 - 20:00",
+      "thursday": "06:00 - 20:00",
+      "friday": "06:00 - 20:00",
+      "saturday": "06:00 - 20:00",
+      "sunday": "06:00 - 20:00",
+      "notes": "Religious services held daily. Visitors welcome but should dress modestly and respectfully. Quiet contemplation encouraged."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free entry. Donations welcome to support the monastic community and maintenance."
+    },
+    "contact": {
+      "phone": "+40 240 565 234",
+      "email": "celicdere@yahoo.com",
+      "website": "https://www.crestinortodox.ro",
+      "address": "Comuna Frecăței, Tulcea County"
+    },
+    "images": [
+      "https://www.crestinortodox.ro/images/celic-dere.jpg"
+    ],
+    "accessibility": "Limited accessibility due to rural forest location. Unpaved forest paths. Not suitable for wheelchair users. Walking shoes recommended.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "45 minutes - 1 hour",
+    "tags": [
+      "monastery",
+      "religious",
+      "orthodox",
+      "forest",
+      "spiritual",
+      "russian-influence",
+      "dobrogea",
+      "peaceful",
+      "retreat",
+      "nature"
+    ]
+  },
+  {
+    "id": "civic-square-tulcea",
+    "name": "Civic Square (Piața Civică) & Mircea the Elder Statue",
+    "category": "cultural",
+    "subcategories": [
+      "square",
+      "monument",
+      "public-space"
+    ],
+    "location": {
+      "lat": 45.1775,
+      "lng": 28.8056,
+      "address": "City Center, Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "At the beating heart of Tulcea stands the Civic Square, where past and present converge beneath the commanding bronze figure of Mircea the Elder—one of medieval Romania's greatest rulers—mounted triumphantly on horseback. Created by renowned sculptor Ion Jalea and unveiled on National Day, December 1, 1972, this impressive equestrian monument has become Tulcea's most iconic landmark. More than just a monument, the square is the city's living room: a vibrant gathering place where locals meet, children play, and visitors pause to admire the heroic voivode who defended these lands over 600 years ago.",
+    "history": "Mircea the Elder (Mircea cel Bătrân) ruled Wallachia from 1386 to 1418, a golden age when he successfully defended Romanian territories against Ottoman expansion and brought prosperity to his realm. During his reign, he integrated the strategic Enisala Fortress into Wallachia's defense network, securing Dobrogea's borders. The statue honoring this national hero was commissioned during the Communist era to celebrate Romanian historical continuity and was unveiled on Romania's National Day, December 1, 1972. Master sculptor Ion Jalea captured Mircea in full battle regalia, his horse mid-stride, projecting strength and determination. A marble slab on the pedestal bears simply his name—no further explanation needed for Romania's legendary defender.",
+    "highlights": [
+      "Iconic equestrian statue of Mircea the Elder by master sculptor Ion Jalea",
+      "Unveiled on National Day (December 1, 1972)",
+      "Central landmark and meeting point of Tulcea",
+      "Honors medieval ruler who defended Dobrogea (1386-1418)",
+      "Dramatic bronze monument capturing historical grandeur",
+      "Bustling pedestrian square surrounding the monument",
+      "Popular spot for photos and civic gatherings",
+      "Surrounded by cafes, restaurants, and shops",
+      "Venue for cultural events and celebrations",
+      "Perfect starting point for exploring historic Tulcea",
+      "Beautiful evening illumination"
+    ],
+    "rating": 4.3,
+    "reviewCount": 234,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Public square, always accessible. Most lively during daytime and early evening. Beautifully lit at night."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free access to public square."
+    },
+    "contact": {
+      "phone": "+40 240 519 000",
+      "email": "info@primaria-tulcea.ro",
+      "website": "https://www.tusitulcea.ro/en/places/the-civic-square",
+      "address": "City Center, Tulcea"
+    },
+    "images": [
+      "https://www.tusitulcea.ro/images/civic-square.jpg"
+    ],
+    "accessibility": "Fully accessible with level pedestrian walkways, benches, and excellent public transport connections. Wheelchair friendly.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "15-30 minutes",
+    "tags": [
+      "civic-square",
+      "monument",
+      "mircea-the-elder",
+      "statue",
+      "ion-jalea",
+      "public-space",
+      "city-center",
+      "landmark",
+      "photography"
+    ]
+  },
+  {
+    "id": "crisan-village",
+    "name": "Crișan Village",
+    "category": "cultural",
+    "subcategories": [
+      "village",
+      "fishing",
+      "delta-hub"
+    ],
+    "location": {
+      "lat": 45.1764,
+      "lng": 29.3551,
+      "address": "Crișan, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Crișan is where Delta adventures begin. Situated 45 km east of Tulcea along the Sulina branch of the Danube, this charming fishing village has evolved into the Delta's primary tourist hub—a perfect blend of traditional waterside life and modern explorer amenities. Colorful houses line the river banks, traditional fishing boats (lotcas) bob at wooden docks, and the air carries the scent of fresh fish and river water. From this strategic location, visitors fan out to explore the surrounding labyrinth of lakes, canals, and wilderness areas. Whether you're a fisherman, photographer, bird-watcher, or simply a traveler seeking the authentic rhythm of Delta life, Crișan is your gateway.",
+    "history": "Crișan began as a traditional fishing settlement, one of many dotting the Sulina branch of the Danube. Generations of families made their living from the river's bounty, developing unique boats and fishing techniques adapted to the Delta's challenging waters. As tourism discovered the Delta in recent decades, Crișan's strategic position—midway between Tulcea and Sulina, with easy access to the Old Danube Canal and surrounding wilderness—transformed it into the region's primary tourist base. Yet despite modern guesthouses and tour operators, the village has retained its fishing heritage. Locals still cast nets at dawn, repair boats by hand, and maintain the timeless connection between river and community that has defined Crișan for generations.",
+    "highlights": [
+      "Primary tourist hub of the Danube Delta",
+      "Strategic location midway between Tulcea (45 km) and Sulina",
+      "Authentic fishing village atmosphere with modern amenities",
+      "Gateway to Mila 23, Caraorman Forest, and Old Danube Canal",
+      "Traditional lotca (fishing boat) rentals available",
+      "Numerous guesthouses, pensions, and eco-resorts",
+      "Excellent base for multi-day Delta exploration",
+      "Fishing expeditions, bird-watching tours, photography trips",
+      "Tourist information center (May-October)",
+      "Fresh fish restaurants serving daily catches",
+      "Access to remote Delta channels and lakes",
+      "Vibrant local community preserving Delta traditions"
+    ],
+    "rating": 4.5,
+    "reviewCount": 876,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Village accessible year-round by boat from Tulcea. Peak season May-September. Winter brings quieter, more authentic experience."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "No village entry fee. Boat transport from Tulcea: 50-100 RON per person (varies by ferry/speedboat). Accommodations range from budget pensions to boutique resorts. Tours and boat rentals priced separately."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "info@ddbra.ro",
+      "website": "https://romaniatourism.com/danube-delta.html",
+      "address": "Crișan, Tulcea County"
+    },
+    "images": [
+      "https://newlebadaresort.com/images/crisan-village.jpg"
+    ],
+    "accessibility": "Accessible only by boat from Tulcea (ferry or private boat). Village paths are relatively flat but can be uneven or muddy. Limited wheelchair accessibility.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-3 days",
+    "tags": [
+      "village",
+      "fishing",
+      "delta-hub",
+      "tourist-center",
+      "boat-access",
+      "accommodations",
+      "base-camp",
+      "authentic",
+      "gateway"
+    ]
+  },
+  {
     "id": "danube-delta-biosphere-reserve",
     "name": "Danube Delta Biosphere Reserve",
     "category": "nature",
@@ -145,6 +663,388 @@
     ]
   },
   {
+    "id": "ethnography-folk-art-museum-tulcea",
+    "name": "Museum of Ethnography and Folk Art",
+    "category": "museum",
+    "subcategories": [
+      "ethnography",
+      "folk-art",
+      "multicultural"
+    ],
+    "location": {
+      "lat": 45.1761,
+      "lng": 28.8025,
+      "address": "2 9 Mai Street, Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "In a region where Romanian, Russian, Turkish, Tatar, Greek, and Roma cultures have interwoven for centuries, the Museum of Ethnography and Folk Art stands as a treasure house of Dobrogea's remarkable multicultural heritage. This fascinating museum houses approximately 8,000 invaluable pieces—traditional costumes in a rainbow of ethnic styles, crafting tools adapted to Delta and steppe environments, folk art reflecting diverse aesthetic traditions, and photo-documents preserving vanishing ways of life. Walking through the galleries, visitors encounter the everyday life of Dobrogea's diverse peoples: how they dressed, worked, celebrated, crafted, and adapted to a habitat unlike any other in Romania. This isn't just Romanian heritage—it's the story of Lipoveni fishermen, Turkish farmers, Tatar shepherds, Romanian settlers, and countless others who made Dobrogea the most culturally diverse region in Romania.",
+    "history": "The museum's establishment recognized a crucial truth: Dobrogea's multicultural heritage was rapidly disappearing as modernization and cultural homogenization erased traditional ways of life. Between 1958 and 2005, the building served various public functions before being dedicated entirely to ethnography and folk art—a mission perfectly suited to Northern Dobrogea's extraordinary diversity. Over decades, curators assembled an invaluable collection of approximately 8,000 pieces, including 1,663 traditional instruments used in occupations and crafts specific to the region. These weren't generic Romanian folk tools; they reflected the unique adaptations of local inhabitants—Romanian, Lipoveni, Turkish, Tatar, and others—to Dobrogea's distinctive environment of delta, steppe, lake, and sea. The collection includes traditional costumes showing the aesthetic preferences of each ethnic group, crafting tools revealing how people made their living from this challenging but bountiful land, household objects reflecting daily life, and extensive photo-documentation capturing traditions before they vanished. Today, the museum serves as both archive and celebration—preserving the material culture of Dobrogea's diverse communities and helping visitors understand the extraordinary multicultural tapestry that makes this region unique in Romania.",
+    "highlights": [
+      "Approximately 8,000 ethnographic pieces—one of Romania's richest collections",
+      "Multicultural collections from Dobrogea's diverse communities",
+      "Traditional costumes from Romanian, Lipoveni, Turkish, Tatar, Greek, Roma populations",
+      "1,663 traditional crafting instruments and occupational tools",
+      "Unique adaptations to Delta, steppe, and coastal environments",
+      "Extensive photo-documentary collection preserving vanishing traditions",
+      "Traditional occupations: fishing, farming, shepherding, crafts",
+      "Folk art reflecting diverse aesthetic traditions",
+      "Household objects showing daily life across ethnic groups",
+      "Temporary exhibitions and special displays",
+      "Educational programs about Dobrogea's multicultural heritage",
+      "Central location in Tulcea city center—easy to visit"
+    ],
+    "rating": 4.4,
+    "reviewCount": 412,
+    "schedule": {
+      "monday": "Closed",
+      "tuesday": "10:00 - 18:00",
+      "wednesday": "10:00 - 18:00",
+      "thursday": "10:00 - 18:00",
+      "friday": "10:00 - 18:00",
+      "saturday": "10:00 - 18:00",
+      "sunday": "10:00 - 18:00",
+      "notes": "Closed Mondays. Last entry 30 minutes before closing (17:30). Special exhibitions and events announced on museum website."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "senior": 5,
+      "child": 5,
+      "notes": "Free entry for children under 7. Combined tickets with other Tulcea museums available for better value. Guided tours available by arrangement."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "2 9 Mai Street, Tulcea"
+    },
+    "images": [
+      "https://www.icemtl.ro/images/ethnography-museum.jpg"
+    ],
+    "accessibility": "Wheelchair accessible with assistance. Central location in Tulcea city center, easy to reach on foot or by public transport. Staff available to assist visitors with mobility needs.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "1 hour",
+    "tags": [
+      "ethnography",
+      "folk-art",
+      "multicultural",
+      "dobrogea",
+      "traditional-costumes",
+      "crafts",
+      "museum",
+      "lipoveni",
+      "turkish",
+      "tatar",
+      "cultural-heritage"
+    ]
+  },
+  {
+    "id": "gazi-ali-pasha-mosque-babadag",
+    "name": "Gazi Ali Pasha Mosque",
+    "category": "religious",
+    "subcategories": [
+      "mosque",
+      "ottoman",
+      "historical"
+    ],
+    "location": {
+      "lat": 45.1583,
+      "lng": 28.7267,
+      "address": "Center of Babadag, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Standing proudly in the heart of Babadag for over four centuries, the Gazi Ali Pasha Mosque is the oldest major Ottoman mosque in Romania and one of Dobrogea's most significant Islamic monuments. Built between 1609 and 1610 by the Ottoman general Gazi Ali Pasha, this architectural treasure exemplifies classical Islamic design with its elegant proportions, graceful dome, and distinctive minaret. Though time and history have weathered its stones, the mosque continues to command attention from all who pass through this ancient town—a powerful testament to Dobrogea's multicultural Ottoman heritage.",
+    "history": "Erected between 1609 and 1610 during the Ottoman Empire's peak, the mosque was commissioned by the military commander Gazi Ali Pasha as both a house of worship and a lasting legacy. Babadag itself carries deep Islamic significance: the town is named after the 13th-century Sufi dervish Baba Sari Saltik (Sarı Saltuk), who led Turkoman settlers to Dobrogea and whose mausoleum remains a major pilgrimage site. After Bayezid I conquered the region in 1393, Babadag flourished as an Ottoman stronghold. The mosque served as the community's spiritual center for centuries, surviving wars, regime changes, and the passage of time. In 1989, it was adapted to also function as a museum, preserving not only the building but the stories of Ottoman Dobrogea. The türbe (tomb) of Gazi Ali Pasha himself stands nearby—the general rests eternally beside his architectural masterpiece.",
+    "highlights": [
+      "Oldest major mosque in Romania (built 1609-1610)",
+      "Built by renowned Ottoman general Gazi Ali Pasha",
+      "Exceptional example of classical Ottoman Islamic architecture",
+      "Over 415 years of continuous history",
+      "Central location in historic Babadag",
+      "Gazi Ali Pasha's türbe (tomb) adjacent to mosque",
+      "Part of Babadag's UNESCO-worthy Ottoman heritage complex",
+      "Near the sacred Kalaigi spring",
+      "Functions as both mosque and historical museum (since 1989)",
+      "Important pilgrimage destination for Turkish and Tatar communities",
+      "Beautiful dome and minaret dominating Babadag skyline",
+      "Living connection to Dobrogea's Ottoman past"
+    ],
+    "rating": 4.4,
+    "reviewCount": 234,
+    "schedule": {
+      "monday": "09:00 - 17:00",
+      "tuesday": "09:00 - 17:00",
+      "wednesday": "09:00 - 17:00",
+      "thursday": "09:00 - 17:00",
+      "friday": "09:00 - 17:00",
+      "saturday": "09:00 - 17:00",
+      "sunday": "Closed",
+      "notes": "May temporarily close during prayer times. Visitors welcome outside worship hours. Respectful attire required (shoulders and knees covered). Remove shoes before entering."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 5,
+      "student": 3,
+      "notes": "Museum entry fee includes guided information. Donations welcome to support preservation."
+    },
+    "contact": {
+      "phone": "+40 240 565 100",
+      "email": "primaria@babadag.ro",
+      "website": "https://www.cniptbabadag.ro/en/",
+      "address": "Center, Babadag, Tulcea County"
+    },
+    "images": [
+      "https://tusitulcea.ro/images/gazi-ali-pasha-mosque.jpg"
+    ],
+    "accessibility": "Central location, easily reached on foot. Some stairs may limit wheelchair access to interior. Ground level viewing possible.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "30-45 minutes",
+    "tags": [
+      "mosque",
+      "ottoman",
+      "1610",
+      "gazi-ali-pasha",
+      "babadag",
+      "oldest",
+      "islamic-heritage",
+      "historical",
+      "pilgrimage"
+    ]
+  },
+  {
+    "id": "gura-portitei-beach",
+    "name": "Gura Portiței Beach & Resort",
+    "category": "nature",
+    "subcategories": [
+      "beach",
+      "resort",
+      "wild-beach"
+    ],
+    "location": {
+      "lat": 44.7667,
+      "lng": 28.9833,
+      "address": "Gura Portiței, between Danube Delta and Black Sea, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Welcome to one of Europe's most extraordinary beaches—where the mighty Danube Delta meets the endless Black Sea. Gura Portiței is a remote paradise stranded on a slender 4-kilometer sand strip between Lake Goloviţa's calm delta waters and the sea's rolling waves. Accessible only by an hour-long boat journey from Jurilovca, this UNESCO-protected beach remains blissfully undeveloped and uncrowded. Here, you can swim in the Black Sea, then walk two minutes across the narrow peninsula to paddle in tranquil delta channels—an experience found nowhere else in the world. Traditional white cottages with blue windows and reed-thatched roofs dot the sand, creating a timeless Mediterranean-meets-Delta aesthetic.",
+    "history": "For generations, Gura Portiței was a secret known only to local fishermen and the most adventurous travelers—those willing to endure the boat journey and rustic conditions for the privilege of this unique location. The first modest resort facilities emerged to serve visitors who discovered this magical intersection of ecosystems. In 2025, following a major €10 million renovation, Gura Portiței Resort reopened as a contemporary destination while carefully preserving its wild, remote character. The iconic traditional architecture—white houses with cobalt-blue trim and golden reed-thatched roofs—remains unchanged, honoring the area's fishing village heritage. Despite modern amenities, Gura Portiței's greatest luxury remains unchanged: isolation, pristine nature, and the extraordinary geography of standing at the meeting point of Europe's greatest river and ancient sea.",
+    "highlights": [
+      "Unique 4 km wild beach where Danube Delta meets Black Sea",
+      "Swim in two ecosystems: sea and delta channels, just minutes apart",
+      "Part of UNESCO Danube Delta Biosphere Reserve",
+      "Accessible only by scenic 1-hour boat ride from Jurilovca",
+      "Recently renovated resort (€10 million investment, 2025)",
+      "Traditional architecture: white houses with blue windows",
+      "Authentic reed-thatched roofs and natural reed beach umbrellas",
+      "Pristine, uncrowded beach—no mass tourism",
+      "Secluded and exclusive location",
+      "Safe parking and boat service from Jurilovca",
+      "Perfect for romantic weekends and digital detox",
+      "Spectacular sunrises and sunsets over the water"
+    ],
+    "rating": 4.8,
+    "reviewCount": 687,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Best season May-September when weather and boat services are optimal. Limited winter access. Advance booking recommended for summer weekends."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Boat transport from Jurilovca: 80-150 RON per person round trip (varies by season and boat type). Resort accommodation priced separately (check website for current rates)."
+    },
+    "contact": {
+      "phone": "+40 240 575 200",
+      "email": "info@guraportitei.ro",
+      "website": "https://www.romania-insider.com/gura-portitei-resort-reopening-june-2025",
+      "address": "Gura Portiței, Tulcea County"
+    },
+    "images": [
+      "https://gabrielastravels.files.wordpress.com/gura-portitei-beach.jpg"
+    ],
+    "accessibility": "Accessible only by boat from Jurilovca harbor. Not suitable for visitors with severe mobility limitations. Sandy beach terrain can be challenging for wheelchairs. Boat boarding requires assistance.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-3 days",
+    "tags": [
+      "beach",
+      "wild-beach",
+      "resort",
+      "remote",
+      "unesco",
+      "black-sea",
+      "delta",
+      "boat-access",
+      "secluded",
+      "exclusive",
+      "paradise"
+    ]
+  },
+  {
+    "id": "halmyris-fortress",
+    "name": "Halmyris Roman & Byzantine Fortress",
+    "category": "historical",
+    "subcategories": [
+      "roman",
+      "fortress",
+      "archaeological"
+    ],
+    "location": {
+      "lat": 45.0833,
+      "lng": 29.2833,
+      "address": "2.5 km east of Murighiol village, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "At the ancient mouth of the Danube, where Roman legions once guarded Europe's frontier, the ruins of Halmyris stand as one of Romania's most important archaeological treasures. This massive Roman and Byzantine fortress, naval port, and settlement was continuously inhabited for an astonishing 1,300 years—from the 6th century BC through the 7th century AD. The fortress commanded the strategic Halmyris Gulf (now silted and vanished), serving as home base for the Classis Flavia Moesica, Rome's powerful Danube fleet. Today, visitors can walk among 15 towers, three monumental gates, and triple defensive ditches, while the recently discovered early Christian basilica and martyrs' crypt add sacred significance to this military stronghold.",
+    "history": "Halmyris (Ancient Greek Ἁλμυρίς, meaning 'salty'—named for the brackish gulf waters) began as a Greek trading post in the 6th century BC. Rome transformed it into a major fortress and naval base, stationing military units and the Danube fleet to guard the empire's northeastern frontier. The fortress reached its zenith during the 1st-4th centuries AD, when its 15 towers and thick walls made it virtually impregnable. But Halmyris holds an even deeper story: archaeologists discovered an early Christian basilica and crypt containing the tomb of martyrs Epictet and Astion, executed around 290 AD during Emperor Diocletian's persecutions. This makes Halmyris not just a military site but a sacred pilgrimage destination for early Christians. The fortress continued through the Byzantine period until the 7th century, when shifting Danube channels moved the river mouth away, stranding the once-vital port and ending its strategic importance.",
+    "highlights": [
+      "Continuously inhabited for 1,300 years (6th century BC - 7th century AD)",
+      "One of Romania's most important Roman archaeological sites",
+      "Massive fortress with 15 towers and 3 monumental entrance gates",
+      "Triple defensive ditch system still visible",
+      "Former home of Classis Flavia Moesica (Roman Danube fleet)",
+      "Early Christian basilica with sacred martyrs' crypt",
+      "Tomb of martyrs Epictet and Astion (290 AD)",
+      "Strategic Roman and Byzantine naval port",
+      "Active archaeological excavation site with ongoing discoveries",
+      "Well-preserved ruins spanning Greek, Roman, and Byzantine periods",
+      "Dramatic location at ancient Danube mouth",
+      "Visitor center with artifacts and interpretive displays"
+    ],
+    "rating": 4.4,
+    "reviewCount": 387,
+    "schedule": {
+      "monday": "09:00 - 17:00",
+      "tuesday": "09:00 - 17:00",
+      "wednesday": "09:00 - 17:00",
+      "thursday": "09:00 - 17:00",
+      "friday": "09:00 - 17:00",
+      "saturday": "09:00 - 17:00",
+      "sunday": "09:00 - 17:00",
+      "notes": "May have seasonal hours (extended in summer, reduced in winter). Confirm access before visiting. Guided tours available by arrangement."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "child": 5,
+      "notes": "Free entry on European Heritage Days (September). Guided tours available for additional fee."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "2.5 km east of Murighiol, Tulcea County"
+    },
+    "images": [
+      "https://danubedelta.org/images/halmyris-fortress.jpg"
+    ],
+    "accessibility": "Accessible by car from Murighiol (2.5 km). Archaeological site features uneven terrain, stone ruins, and earthworks. Limited wheelchair accessibility. Sturdy footwear recommended.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "roman",
+      "byzantine",
+      "fortress",
+      "archaeological",
+      "naval-port",
+      "early-christian",
+      "martyrs",
+      "ruins",
+      "history",
+      "greek"
+    ]
+  },
+  {
+    "id": "independence-monument-tulcea",
+    "name": "Independence Monument (Monumentul Independenței)",
+    "category": "historical",
+    "subcategories": [
+      "monument",
+      "memorial",
+      "historical"
+    ],
+    "location": {
+      "lat": 45.1803,
+      "lng": 28.8045,
+      "address": "Hora Hill, in the courtyard of History Museum, Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "Rising proudly atop Hora Hill with commanding views across Tulcea, the Independence Monument stands as a solemn tribute to Romanian heroes who gave their lives in the War of Independence (1877-1878)—the defining conflict that freed Romania from Ottoman rule and established the nation's sovereignty. The monument's elevated position in the courtyard of the History and Archaeology Museum is no accident: from this historic hilltop, visitors can survey the city below while reflecting on the sacrifice that made modern Romania possible. The hill itself sits beside the ruins of ancient Aegyssus fortress, connecting Romania's ancient past with its modern national identity.",
+    "history": "The Romanian War of Independence (1877-1878) was the crucible in which modern Romania was forged. Fighting alongside Russia against the Ottoman Empire, Romanian forces proved their valor in battles like Plevna and Grivița, securing recognition as an independent state after centuries of foreign domination. The Independence Monument was erected to ensure those sacrifices would never be forgotten, honoring the soldiers who fell so that Romania could be free. Its placement on Hora Hill—one of Tulcea's highest points—symbolically elevates the fallen heroes above the city they helped liberate. The monument has stood watch over Tulcea for generations, a constant reminder that freedom is never free and that Romania's independence was purchased with blood and courage.",
+    "highlights": [
+      "Memorial to the War of Independence (1877-1878)",
+      "Honors Romanian soldiers who died fighting for independence",
+      "Dramatic hilltop location on Hora Hill",
+      "Spectacular panoramic views across Tulcea and the Danube",
+      "Adjacent to ancient Aegyssus fortress ruins",
+      "Located in the courtyard of History & Archaeology Museum",
+      "Historic significance for Romanian national identity",
+      "Beautiful hillside setting with landscaped grounds",
+      "Popular spot for reflection and photography",
+      "Part of Tulcea's museum complex",
+      "Connects ancient history (Aegyssus) with modern nation-building"
+    ],
+    "rating": 4.2,
+    "reviewCount": 289,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Monument accessible at all times. Best visited during museum hours (10:00-18:00) to combine with museum visit and gain full historical context."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free access to monument and hilltop grounds. Museum entry fee applies separately if visiting museum exhibits."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "Str. Gloriei, Tulcea"
+    },
+    "images": [
+      "https://www.icemtl.ro/images/independence-monument.jpg"
+    ],
+    "accessibility": "Hilltop location requires climbing stairs and steep paths. Limited accessibility for wheelchair users. Benches available at the summit for rest.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "15-30 minutes",
+    "tags": [
+      "monument",
+      "memorial",
+      "war",
+      "independence",
+      "historical",
+      "panoramic-views",
+      "tulcea",
+      "patriotic",
+      "1877-1878"
+    ]
+  },
+  {
     "id": "letea-forest",
     "name": "Letea Forest",
     "category": "nature",
@@ -211,6 +1111,310 @@
       "unesco",
       "oldest-reserve",
       "subtropical"
+    ]
+  },
+  {
+    "id": "macin-mountains-national-park",
+    "name": "Măcin Mountains National Park",
+    "category": "nature",
+    "subcategories": [
+      "hiking",
+      "mountains",
+      "trails"
+    ],
+    "location": {
+      "lat": 45.2667,
+      "lng": 28.1333,
+      "address": "Măcin, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Welcome to Romania's oldest mountains—400 million years old, these ancient peaks were already ancient when dinosaurs walked the earth. The Măcin Mountains National Park sprawls across northwestern Dobrogea between the Danube Valley, Luncavița Valley, and the Cerna-Horia saddle, protecting a unique world where geology, botany, and history intersect. Though modest in height (the highest peak barely reaches 467 meters), these weathered summits offer spectacular panoramic views, a network of excellent hiking and cycling trails, and a remarkable diversity of flora and fauna found nowhere else in Romania. This is where hikers, nature lovers, and geology enthusiasts come to touch stones older than the Carpathians.",
+    "history": "The Măcin Mountains hold the title of Romania's oldest mountains, with geological formations stretching back over 400 million years to the Paleozoic Era—when the supercontinent Pangaea was still forming. While the Carpathians are mere teenagers at 25 million years old, the Măcin Mountains are ancient elders, worn down by eons of erosion from towering peaks to today's gentle ridges. For millennia, these mountains witnessed the passage of countless civilizations: Thracians, Greeks, Romans, Turks, and Romanians all traversed these slopes. Recognizing the area's unique geological heritage and biodiversity, Romania designated it as a national park to preserve special ecosystems like the Beech Valley Forest (Valea Fagului) and the famous Peony Hill (Poiana cu Bujori), where thousands of wild peonies bloom each May in a crimson carpet.",
+    "highlights": [
+      "Romania's oldest mountains—over 400 million years old",
+      "12 marked hiking trails ranging from easy to challenging",
+      "5 themed educational trails exploring geology, flora, and fauna",
+      "10 designated cycling tourism trails",
+      "Special nature reserves: Beech Valley Forest (Valea Fagului)",
+      "Peony Hill (Poiana cu Bujori)—spectacular May blooms",
+      "Diverse endemic flora and fauna unique to Dobrogea",
+      "Panoramic views from ancient weathered peaks",
+      "Geological formations predating the Carpathians",
+      "Accessible, pleasant hiking suitable for families",
+      "Visitor center with exhibits and trail information",
+      "Rare Mediterranean and steppe plant species"
+    ],
+    "rating": 4.6,
+    "reviewCount": 678,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Park accessible year-round. Visitor center typically open 09:00-17:00 (confirm seasonal hours). Best hiking April-October."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free entry to the park. Guided tours and educational programs available for a fee. Donations to park conservation welcome."
+    },
+    "contact": {
+      "phone": "+40 240 560 068",
+      "email": "office@parcmacin.ro",
+      "website": "https://parcmacin.ro",
+      "address": "Măcin, Tulcea County"
+    },
+    "images": [
+      "https://parcmacin.ro/images/macin-mountains.jpg"
+    ],
+    "accessibility": "Several trails suitable for moderate fitness levels and families. Terrain varies from easy paths to rocky climbs. Not all areas wheelchair accessible. Visitor center is accessible.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "4-8 hours",
+    "tags": [
+      "hiking",
+      "mountains",
+      "trails",
+      "nature",
+      "oldest-mountains",
+      "cycling",
+      "national-park",
+      "geology",
+      "endemic-species"
+    ]
+  },
+  {
+    "id": "mahmudia-village",
+    "name": "Mahmudia Village",
+    "category": "cultural",
+    "subcategories": [
+      "village",
+      "fishing",
+      "gateway"
+    ],
+    "location": {
+      "lat": 45.1167,
+      "lng": 28.9833,
+      "address": "Mahmudia, 15 km from Tulcea on Sfântu Gheorghe branch",
+      "region": "Tulcea"
+    },
+    "description": "Where romance and wilderness meet, Mahmudia sits gracefully on the Sfântu Gheorghe branch of the Danube, just 15 km from Tulcea by road—making it the most accessible gateway to the Delta's wild heart. Legend whispers that Sultan Mahmud II himself fell in love here with a local girl during a 19th-century visit, asking her to marry him and lending his name to the village forever. Today, Mahmudia blends that romantic past with a thriving present as a fishing community and tourist hub. From its docks, boats depart daily for the UNESCO-protected wilderness beyond, where pelicans glide over mirror-calm channels and traditional fishermen still cast their nets as they have for generations.",
+    "history": "Mahmudia's name carries the legacy of Sultan Mahmud II (1808-1839), the Ottoman reformer who traveled through this fishing village en route to Tulcea. Local legend claims he was so enchanted by a beautiful local girl that he proposed marriage, cementing the village's name in history—whether the proposal succeeded remains a mystery. For centuries, Mahmudia thrived on fishing, with boats traveling 25 km into the delta to reach the richest lakes. Roman and Byzantine vestiges nearby testify to even older settlements, as this strategic position on the Sfântu Gheorghe branch has always attracted inhabitants. After communism's fall, Mahmudia reinvented itself as the Delta's most accessible gateway, building marinas, guesthouses, and restaurants while preserving its fishing traditions. Today, it successfully balances modern tourism with authentic Delta life.",
+    "highlights": [
+      "Most accessible gateway to Danube Delta UNESCO Biosphere (15 km from Tulcea)",
+      "Romantic legend of Sultan Mahmud II's love story",
+      "Located on scenic Sfântu Gheorghe branch",
+      "Only Delta gateway reachable by car from Tulcea",
+      "Traditional fishing village with authentic atmosphere",
+      "Excellent fish restaurants serving fresh local catches (fish soup, brine)",
+      "Boat tours to observe pelicans, egrets, and delta wildlife",
+      "Sport fishing paradise with expert local guides",
+      "Access point to Uzlina and Saraturile nature reserves",
+      "Modern marina facilities with boat rentals",
+      "Nearby Roman and Byzantine archaeological sites",
+      "Comfortable accommodation options from camping to resorts"
+    ],
+    "rating": 4.4,
+    "reviewCount": 298,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Village accessible year-round by car. Boat tour services peak April-October. Many restaurants and accommodations seasonal."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "No entry fee to village. Boat tours 50-150 RON per person depending on duration and destination. Accommodations and dining priced separately."
+    },
+    "contact": {
+      "phone": "+40 240 570 100",
+      "email": "primaria@mahmudia.ro",
+      "website": "https://danubedelta.org/en/location/mahmudia/",
+      "address": "Mahmudia, Tulcea County"
+    },
+    "images": [
+      "https://www.dolphincamping.ro/images/mahmudia-village.jpg"
+    ],
+    "accessibility": "Easily accessible by car from Tulcea (15 km, paved road). Good road connections. Modern marina and boat facilities. Some wheelchair-accessible accommodations available.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "4-8 hours or overnight stay",
+    "tags": [
+      "village",
+      "gateway",
+      "fishing",
+      "mahmudia",
+      "sultan-mahmud",
+      "boat-tours",
+      "traditional-food",
+      "pelicans",
+      "accessible",
+      "legend"
+    ]
+  },
+  {
+    "id": "mila-23-village",
+    "name": "Mila 23 Fishing Village",
+    "category": "cultural",
+    "subcategories": [
+      "village",
+      "lipoveni",
+      "fishing"
+    ],
+    "location": {
+      "lat": 45.1667,
+      "lng": 29.3833,
+      "address": "Mila 23, Danube Delta, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Mila 23 is the Danube Delta's soul made visible—a timeless fishing village frozen at nautical mile 23 from Sulina, accessible only by boat, where time moves to the rhythm of tides and seasons rather than clocks. This enchanting settlement on a bend of the 'Old Danube' (Dunărea Veche) is home to the Lipoveni, descendants of Russian Old Believers who fled religious persecution in the 18th century and found refuge in the Delta's labyrinthine channels. Colorful wooden houses line the waterways, traditional lotca boats bob at every doorstep, and the air carries the scent of smoked fish and Orthodox incense. This is Delta life at its most authentic—no roads, no crowds, just water, reeds, fish, and a community that has preserved centuries-old traditions in splendid isolation.",
+    "history": "When 19th-century engineers mapped the Sulina arm starting from the Black Sea port, they marked distances in nautical miles. At mile 23, they found a bend on the Old Danube branch already inhabited by Lipoveni (Russian Old Believers) who had fled Tsarist persecution in the late 18th and early 19th centuries. These devout communities sought places so remote that religious authorities could never reach them—and the Delta's maze of channels provided perfect sanctuary. The Lipoveni built their village on stilts and floating platforms, developing unique fishing techniques and boat-building skills that made them the Delta's master watermen. Despite numerous floods that reshaped the Delta over centuries, Mila 23 endured, its residents rebuilding each time with characteristic resilience. Today, the village preserves its archaic charm: Lipoveni traditions, distinctive Russian-influenced Orthodox practices, unmatched fishing expertise, and a way of life that has remained fundamentally unchanged for over 200 years.",
+    "highlights": [
+      "Accessible only by water—no roads lead here",
+      "Authentic Lipoveni (Russian Old Believer) community",
+      "23 nautical miles inland from Sulina on Old Danube channel",
+      "Traditional fishing village preserving 200-year-old way of life",
+      "Colorful wooden houses and distinctive architecture",
+      "Lipoveni cultural traditions: music, crafts, religious practices",
+      "Master fishermen offering authentic fishing experiences",
+      "Delicious Lipoveni cuisine: fresh fish, borscht, pickles",
+      "Traditional lotca boats at every doorstep",
+      "Peaceful, contemplative atmosphere—truly off the grid",
+      "Important living cultural heritage site",
+      "Extraordinary hospitality and authentic homestays",
+      "Perfect for cultural immersion and photography"
+    ],
+    "rating": 4.8,
+    "reviewCount": 1247,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Village accessible by boat only from Crișan (45 min) or Tulcea (2-3 hours). Boat schedules vary by season—arrange in advance."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "No entry fee to village. Boat transportation from Crișan: 50-100 RON per person; from Tulcea: 100-150 RON per person (varies by operator, boat type, and group size). Homestays and guesthouses priced separately."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "info@ddbra.ro",
+      "website": "https://danubedelta.org/en/location/mila-23/",
+      "address": "Mila 23, Tulcea County"
+    },
+    "images": [
+      "https://www.discoverdanubedelta.com/images/mila-23.jpg"
+    ],
+    "accessibility": "Accessible only by boat from Crișan or Tulcea. Not suitable for visitors with severe mobility limitations. Village paths are narrow wooden walkways that can be uneven or wet.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "4-8 hours",
+    "tags": [
+      "village",
+      "lipoveni",
+      "fishing",
+      "traditional",
+      "cultural",
+      "russian-heritage",
+      "authentic",
+      "boat-only",
+      "old-believers",
+      "isolation",
+      "cultural-heritage"
+    ]
+  },
+  {
+    "id": "murighiol-village",
+    "name": "Murighiol Village",
+    "category": "cultural",
+    "subcategories": [
+      "village",
+      "gateway",
+      "delta-access"
+    ],
+    "location": {
+      "lat": 45.0667,
+      "lng": 29.1833,
+      "address": "Murighiol, 38 km east of Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "Just 38 km from Tulcea along a scenic road through Dobrogean countryside, Murighiol stands as one of the Danube Delta's most accessible and welcoming gateways. This charming village—whose Turkish name means 'lake of ants'—was among Romania's first designated 'tourist villages' in 1973, and it has perfected the role over five decades. Traditional Slavic-style houses adorned with vibrant folk motifs (mermaids, sun rays, fish, and the tree of life) line the streets, while the village marina bustles with boats departing for Uzlina and deeper Delta explorations. Best of all, you can drive here—no boat required—making Murighiol the perfect Delta entry point for travelers who want wilderness adventure with convenient access.",
+    "history": "Murighiol's strategic location near the Delta's edge has made it an important settlement for centuries. Just 2.5 km to the west lie the ruins of Halmyris, the massive Roman-Byzantine fortress that guarded the Danube frontier for over a millennium—tangible proof that this area has always been a gateway between civilization and wilderness. The village itself developed under Ottoman and later Romanian rule, with Slavic settlers contributing the distinctive architectural style still visible in traditional homes. In 1973, Romania's government officially designated Murighiol as one of the country's first 'tourist villages,' recognizing its potential as a Delta access point. The designation proved prescient: Murighiol has grown into a well-equipped base with modern marina facilities, guesthouses, and restaurants while preserving its traditional character. The village encompasses 792 hectares and administers seven smaller settlements, including nearby Uzlina, which hosts the Danube Delta Biosphere Reserve offices.",
+    "highlights": [
+      "One of the most accessible gateways to Danube Delta UNESCO site",
+      "Only 38 km from Tulcea by car on paved road (222C)",
+      "Official 'tourist village' designation since 1973",
+      "Traditional Slavic architecture with colorful folk motifs",
+      "Houses decorated with mermaids, sun rays, fish, and tree of life",
+      "Well-equipped marina with boat rentals and tours",
+      "Jump-off point for Uzlina and deeper Delta channels",
+      "Near Halmyris Roman fortress (2.5 km)—combine ancient history with Delta nature",
+      "Good infrastructure: accommodations, restaurants, services",
+      "Danube Delta Biosphere Reserve offices nearby in Uzlina",
+      "Scenic countryside drive from Tulcea",
+      "Perfect base for multi-day Delta exploration"
+    ],
+    "rating": 4.4,
+    "reviewCount": 389,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Village accessible year-round by car. Boat tour services peak April-October. Many accommodations and restaurants seasonal."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "No entry fee to village. Accommodations range from budget guesthouses to comfortable hotels. Boat rentals and guided tours priced separately (typically 50-150 RON per person)."
+    },
+    "contact": {
+      "phone": "+40 240 560 200",
+      "email": "primaria@murighiol.ro",
+      "website": "https://danubedelta.org/en/location/murighiol/",
+      "address": "Murighiol, Tulcea County"
+    },
+    "images": [
+      "https://www.wild-danube-delta.com/images/murighiol-village.jpg"
+    ],
+    "accessibility": "Easily accessible by car from Tulcea (38 km, paved road). Good road infrastructure and parking. Marina facilities accessible. Some wheelchair-friendly accommodations available.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "2-4 hours as gateway, or overnight stay",
+    "tags": [
+      "village",
+      "gateway",
+      "delta-access",
+      "tourist-village",
+      "marina",
+      "boat-rentals",
+      "uzlina",
+      "slavic-architecture",
+      "accessible"
     ]
   },
   {
@@ -282,6 +1486,769 @@
     ]
   },
   {
+    "id": "niculitel-basilica",
+    "name": "Niculițel Paleochristian Basilica",
+    "category": "historical",
+    "subcategories": [
+      "basilica",
+      "early-christian",
+      "archaeological"
+    ],
+    "location": {
+      "lat": 45.1667,
+      "lng": 28.5333,
+      "address": "Niculițel, 18 miles west of Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "Hidden beneath Dobrogean soil for over 1,600 years, the Niculițel Basilica is an archaeological miracle—a paleochristian monument unique in the world, dating to 370 AD during Emperor Valerius' reign. This remarkably preserved three-nave basilica with its semicircular apse stands as one of Romania's oldest and most important Christian monuments. But the basilica's true significance lies beneath: under the altar, a brick-vaulted crypt guards the sacred relics of four early Christian martyrs—Zotikos, Attalos, Kamasis, and Philippos—who gave their lives for their faith in the 3rd century. This is not merely ruins; it is holy ground where Christianity's earliest followers worshipped in secret, buried their martyrs, and laid the foundations of faith that would one day transform Europe.",
+    "history": "For sixteen centuries, the Niculițel Basilica slept beneath the earth, its location forgotten, its martyrs' names whispered only in ancient texts. Then in 1971, violent rains washed away the concealing soil, exposing ancient walls to stunned local residents. Archaeological excavations from 1971-1975 revealed an extraordinary discovery: a complete paleochristian basilica built between the late 4th and 6th centuries directly above martyr tombs. Researchers found four martyrs' remains in a collective sarcophagus beneath the altar—Zotikos, Attalos, Kamasis, and Philippos—victims of Diocletian's brutal persecutions. Historical sources record that an 'impressive number' of Christians were martyred at nearby Noviodunum (modern Isaccea), making Niculițel fundamental proof of organized Christian communities thriving in Dobrogea from the 3rd century onward. The basilica's architecture, burial customs, and artifacts provide invaluable insights into how early Christianity adapted Roman building traditions for worship in what was then the empire's distant frontier.",
+    "highlights": [
+      "Built in 370 AD—one of Romania's oldest Christian monuments",
+      "Unique paleochristian basilica with worldwide significance",
+      "Remarkably preserved three-nave basilica with semicircular apse",
+      "Sacred crypt beneath altar containing relics of 4 martyrs",
+      "Martyrs: Zotikos, Attalos, Kamasis, and Philippos (3rd century)",
+      "Discovered dramatically in 1971 after rainstorm erosion",
+      "Proof of organized Christianity in Dobrogea from 3rd century",
+      "Built directly above martyr burial site—sacred pilgrimage location",
+      "Important archaeological and religious site for Christian history",
+      "Rare surviving example of early Christian architecture",
+      "Connection to ancient Noviodunum martyrdoms",
+      "Museum displays artifacts and tells martyrs' stories"
+    ],
+    "rating": 4.6,
+    "reviewCount": 412,
+    "schedule": {
+      "monday": "Closed",
+      "tuesday": "10:00 - 17:00",
+      "wednesday": "10:00 - 17:00",
+      "thursday": "10:00 - 17:00",
+      "friday": "10:00 - 17:00",
+      "saturday": "10:00 - 17:00",
+      "sunday": "10:00 - 17:00",
+      "notes": "Closed Mondays. May have restricted access during restoration or conservation work. Confirm access before visiting. Guided tours recommended for full historical context."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "senior": 5,
+      "child": 5,
+      "notes": "Guided tours available for groups (advance booking recommended). Photography permitted."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "Niculițel, Tulcea County"
+    },
+    "images": [
+      "https://www.icemtl.ro/images/niculitel-basilica.jpg"
+    ],
+    "accessibility": "Accessible by car from Tulcea (18 miles/29 km). Archaeological site features uneven ground and stairs. Limited wheelchair accessibility. Visitors should wear appropriate footwear.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "45 minutes - 1 hour",
+    "tags": [
+      "basilica",
+      "paleochristian",
+      "martyrs",
+      "370-ad",
+      "archaeological",
+      "early-christianity",
+      "unique",
+      "sacred",
+      "pilgrimage",
+      "roman"
+    ]
+  },
+  {
+    "id": "noviodunum-fortress-isaccea",
+    "name": "Noviodunum Roman & Byzantine Fortress",
+    "category": "historical",
+    "subcategories": [
+      "roman",
+      "byzantine",
+      "archaeological"
+    ],
+    "location": {
+      "lat": 45.2667,
+      "lng": 28.4833,
+      "address": "2 km east of Isaccea town, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "On a commanding promontory above the Danube's right bank, where the great river makes its final turn before fragmenting into the Delta, stand the ruins of Noviodunum ad Istrum—one of Rome's most strategic fortresses on the empire's northeastern frontier. For over a millennium, from the 1st-2nd century AD through the Byzantine period, this massive fortification guarded the last fordable crossing before the Delta's watery labyrinth made the Danube impassable. From these walls, Roman legionaries and later Byzantine soldiers watched for barbarian invasions, controlled vital river trade, and held the line between civilization and wilderness. Today, Noviodunum's impressive defensive walls, the monumental Large Tower, and extensive necropolises make it one of northern Dobrogea's most important archaeological treasures.",
+    "history": "Noviodunum ad Istrum (New City on the Danube) was established during Rome's conquest of Dobrogea in the 1st-2nd century AD, built on a strategic promontory that nature seemed to design for defense. The fortress guarded the crucial last ford before the Danube Delta—whoever controlled this crossing controlled movement between the Balkans and the steppes beyond. Roman engineers constructed massive walls, towers, and barracks to house legionaries tasked with holding this vital position. An extensive necropolis outside the walls, with hundreds of cremation graves, testifies to generations of soldiers who lived, died, and were honored here. When Rome fell and Byzantium rose, Noviodunum remained strategic; Byzantine emperors reinforced the fortifications, recognizing what Romans had known: this promontory was too valuable to abandon. Systematic archaeological excavations began in 1955 when Danube erosion threatened to sweep the ruins into the river, and work continues today, each season revealing new insights into life on the Roman frontier.",
+    "highlights": [
+      "Major Roman frontier fortress (1st-2nd century AD) on Lower Danube",
+      "Strategic promontory commanding last ford before Danube Delta",
+      "Over 1,000 years of continuous military occupation (Roman through Byzantine)",
+      "Impressive Large Tower and defensive wall system",
+      "Extensive early Roman necropolis with cremation graves",
+      "Byzantine period fortifications and rebuilding phases",
+      "Active archaeological site—ongoing excavations since 1955",
+      "One of northern Dobrogea's most important archaeological sites",
+      "Spectacular views over the Danube from ancient ramparts",
+      "Museum displays artifacts spanning centuries of occupation",
+      "European Heritage Days events annually",
+      "Vital strategic location controlling Danube crossings"
+    ],
+    "rating": 4.2,
+    "reviewCount": 198,
+    "schedule": {
+      "monday": "09:00 - 17:00",
+      "tuesday": "09:00 - 17:00",
+      "wednesday": "09:00 - 17:00",
+      "thursday": "09:00 - 17:00",
+      "friday": "09:00 - 17:00",
+      "saturday": "09:00 - 17:00",
+      "sunday": "09:00 - 17:00",
+      "notes": "Access may be restricted during active excavation seasons (typically summer). Special events and guided tours during European Heritage Days (June). Confirm access before visiting."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "child": 5,
+      "notes": "Free entry during European Heritage Days events. Guided tours available by arrangement for additional fee."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "2 km east of Isaccea, Tulcea County"
+    },
+    "images": [
+      "https://www.panacomp.net/noviodunum/images/noviodunum-fortress.jpg"
+    ],
+    "accessibility": "Accessible by car from Isaccea town (2 km). Archaeological site located on promontory with uneven terrain, earthworks, and stone ruins. Limited wheelchair accessibility. Sturdy footwear recommended.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "roman",
+      "byzantine",
+      "fortress",
+      "archaeological",
+      "danube-frontier",
+      "1st-century",
+      "noviodunum",
+      "isaccea",
+      "strategic",
+      "military-history"
+    ]
+  },
+  {
+    "id": "saon-monastery",
+    "name": "Saon Monastery",
+    "category": "religious",
+    "subcategories": [
+      "monastery",
+      "orthodox",
+      "church"
+    ],
+    "location": {
+      "lat": 45.2139,
+      "lng": 28.7028,
+      "address": "11 km from Tulcea towards Niculițel",
+      "region": "Tulcea"
+    },
+    "description": "Three gleaming silver domes rise above rolling vineyards, announcing Saon Monastery long before you reach it. Just 11 km from Tulcea along a scenic road winding through Dobrogea's wine country, this beautiful Orthodox nunnery occupies a blessed hilltop near Lake Telincea and Lake Rotundu. The monastery's three distinctive cupolas catch the sunlight and seem to float above the landscape, visible for miles. Below, carefully tended gardens surround elegant religious buildings where an active community of nuns maintains centuries-old Orthodox traditions. The peaceful atmosphere, stunning architecture, and panoramic views over lakes and vineyards make Saon a spiritual oasis and one of Dobrogea's most photogenic monasteries.",
+    "history": "Saon Monastery's story reflects the resilience of Orthodox faith in Dobrogea. In 1909, Bishop Nifon recognized the need for a grander spiritual center in this wine-growing region and initiated construction of a magnificent new church crowned with three towers. The ambitious project created what stands today: an architectural gem combining traditional Byzantine elements with Romanian Orthodox style. In 1930, the monastery transitioned to a nunnery, welcoming a community of Orthodox nuns who have maintained the site and its spiritual traditions for nearly a century. The name 'Saon' carries deep significance in Dobrogean religious history, connecting the modern monastery to older spiritual traditions in the region. Through decades of communist suppression and post-revolution revival, Saon's nuns have preserved their contemplative life, tending gardens, conducting services, and welcoming pilgrims and visitors who seek peace among the vineyards.",
+    "highlights": [
+      "Three stunning silver domes—monastery's iconic architectural feature",
+      "Beautiful hilltop location surrounded by vineyards",
+      "Scenic setting near Lake Telincea and Lake Rotundu",
+      "Active nunnery with contemplative spiritual atmosphere",
+      "Built 1909 under Bishop Nifon's direction",
+      "Beautifully maintained gardens and grounds",
+      "Traditional Orthodox church services daily",
+      "Peaceful retreat from urban life",
+      "Panoramic views over Dobrogean countryside",
+      "Just 11 km from Tulcea—easy day trip",
+      "Excellent photography location—especially golden hour",
+      "Connection to deeper Dobrogean religious history"
+    ],
+    "rating": 4.4,
+    "reviewCount": 312,
+    "schedule": {
+      "monday": "06:00 - 20:00",
+      "tuesday": "06:00 - 20:00",
+      "wednesday": "06:00 - 20:00",
+      "thursday": "06:00 - 20:00",
+      "friday": "06:00 - 20:00",
+      "saturday": "06:00 - 20:00",
+      "sunday": "06:00 - 20:00",
+      "notes": "Church services held daily (early morning and evening). Visitors welcome but respectful behavior and modest attire required. Photography of exterior permitted; ask permission for interior photos."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free entry. Donations gratefully accepted to support the monastic community and maintenance."
+    },
+    "contact": {
+      "phone": "+40 240 564 123",
+      "email": "manastireasaon@gmail.com",
+      "website": "https://www.facebook.com/manastireasaon/",
+      "address": "Niculițel, Tulcea County"
+    },
+    "images": [
+      "https://www.crestinortodox.ro/images/manastirea-saon.jpg"
+    ],
+    "accessibility": "Partially accessible. Main church and grounds accessible with assistance. Some areas (gardens, terraces) may be challenging for wheelchair users due to slopes and steps.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "30 minutes - 1 hour",
+    "tags": [
+      "monastery",
+      "religious",
+      "orthodox",
+      "church",
+      "nunnery",
+      "spiritual",
+      "vineyards",
+      "scenic",
+      "architecture",
+      "silver-domes"
+    ]
+  },
+  {
+    "id": "sari-saltuk-mausoleum-babadag",
+    "name": "Sari Saltuk Dede Mausoleum",
+    "category": "religious",
+    "subcategories": [
+      "mausoleum",
+      "pilgrimage",
+      "islamic"
+    ],
+    "location": {
+      "lat": 45.1592,
+      "lng": 28.7250,
+      "address": "Măcin Street, Babadag, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "In the heart of Babadag—a town that bears his name—lies the sacred resting place of Baba Sari Saltuk Dede, one of Islam's most legendary mystics. This revered 13th-century dervish brought Islam to Dobrogea, leading Turkoman settlers to establish what would become one of Romania's most important Ottoman towns. The mausoleum, built in 1484 by Sultan Bayezid II himself after a miraculous military victory he attributed to the saint's intercession, has been a pilgrimage destination for over five centuries. Even Suleiman the Magnificent paid his respects here in 1538. Today, the türbe (tomb) remains a powerful spiritual site where Turkish, Tatar, and Muslim pilgrims from across the Balkans come to honor the dervish who changed Dobrogea's history forever.",
+    "history": "Sari Saltuk (Sarı Saltuk) was a 13th-century Sufi dervish whose life blends history and legend so thoroughly that separating them is impossible—and perhaps unnecessary. He led Turkoman settlers to Dobrogea around 1263, establishing the settlement that would become Babadag ('Father's Mountain'). The famous Moroccan traveler Ibn Battuta visited in 1334 and recorded the town as 'Baba Saltuk,' describing it as the furthest outpost of the 'Turks' (the Golden Horde). After Sari Saltuk's death around 1293, his tomb became immediately sacred. Over a century later, in 1484/1485, Ottoman Sultan Bayezid II visited the tomb during a military campaign. When he achieved a significant victory shortly after, he attributed his success to the saint's blessing and ordered construction of a magnificent mausoleum, plus a mosque and hamam (bath) nearby. The town flourished into the most important urban center in 16th-century Dobrogea, attracting even Sultan Suleiman the Magnificent, who made pilgrimage here in 1538. For centuries, Sari Saltuk's mausoleum has drawn believers seeking blessings, miracles, and connection to the dervish whose spiritual power is said to protect Babadag still.",
+    "highlights": [
+      "Sacred tomb of legendary 13th-century dervish Sari Saltuk Dede",
+      "Founder of Babadag—the town literally named after him",
+      "Mausoleum built by Sultan Bayezid II in 1484/1485",
+      "One of the most important Islamic pilgrimage sites in Romania and the Balkans",
+      "Visited by Sultan Suleiman the Magnificent (1538)",
+      "Historic connection to Golden Horde and Turkoman settlement",
+      "Mentioned by Ibn Battuta, medieval Islam's greatest traveler (1334)",
+      "Beautiful Ottoman architectural style",
+      "Adjacent to historic mosque and hamam (both 15th century)",
+      "Active pilgrimage site—believers come seeking blessings",
+      "Central to Babadag's identity and Ottoman heritage",
+      "Powerful spiritual atmosphere steeped in Sufi tradition"
+    ],
+    "rating": 4.3,
+    "reviewCount": 187,
+    "schedule": {
+      "monday": "09:00 - 17:00",
+      "tuesday": "09:00 - 17:00",
+      "wednesday": "09:00 - 17:00",
+      "thursday": "09:00 - 17:00",
+      "friday": "09:00 - 17:00",
+      "saturday": "09:00 - 17:00",
+      "sunday": "Closed",
+      "notes": "Respectful behavior essential—this is an active pilgrimage site. Modest attire required (shoulders and knees covered). Remove shoes before entering. Visitors welcome but please respect worshippers."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 5,
+      "notes": "Small entry fee supports maintenance. Donations welcome and appreciated."
+    },
+    "contact": {
+      "phone": "+40 240 565 100",
+      "email": "primaria@babadag.ro",
+      "website": "https://www.cniptbabadag.ro/en/",
+      "address": "Măcin Street, Babadag"
+    },
+    "images": [
+      "https://kulturenvanteri.com/images/sari-saltuk-babadag.jpg"
+    ],
+    "accessibility": "Central location in Babadag, easily reached on foot or by car. Some stairs inside may limit wheelchair access to upper levels. Ground-level viewing possible.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "30 minutes",
+    "tags": [
+      "mausoleum",
+      "dervish",
+      "pilgrimage",
+      "sari-saltuk",
+      "bayezid-ii",
+      "islamic-heritage",
+      "ottoman",
+      "1484",
+      "sufi",
+      "sacred",
+      "founder"
+    ]
+  },
+  {
+    "id": "sarichioi-village",
+    "name": "Sarichioi Village",
+    "category": "cultural",
+    "subcategories": [
+      "lipoveni",
+      "fishing",
+      "traditional"
+    ],
+    "location": {
+      "lat": 44.9167,
+      "lng": 28.9667,
+      "address": "Sarichioi, Tulcea County, on Razim Lake shore",
+      "region": "Tulcea"
+    },
+    "description": "Where Russia meets Romania on the shores of the country's largest lake, Sarichioi stands as the cultural capital of Romania's Lipoveni (Russian Old Believer) community. This enchanting village on Razim Lake's shoreline is a living museum of Russian Orthodox tradition, fishing heritage, and remarkable wooden architecture. Traditional houses line the streets, their facades adorned with intricate carved decorations, delicate traforated windows, and sculptured frontisans—all crowned with golden thatched roofs crafted by local artisans. The Turkish name 'Sarichioi' (Yellow Village) perfectly captures the honey-colored reeds that blanket village rooftops. At the old fishing port, weathered wooden piers stretch into the lake where traditional fishing boats bob gently, testament to centuries of Lipoveni mastery of these waters.",
+    "history": "Sarichioi's story is one of refuge and resilience. In the 18th and 19th centuries, Russian Old Believers (Lipoveni)—devout Orthodox Christians who rejected church reforms and fled Tsarist persecution—received permission from Ottoman authorities to settle between Tulcea and Babadag. They reconstructed the village of Sarichioi (Seriacovo in Russian) on Razim Lake's shore, choosing a location where fishing could sustain their communities and isolation could preserve their faith. The term 'lipoveni,' originally a derogatory nickname, eventually became their official ethnic designation, worn now with pride. The village's location carries even deeper history: in ancient times, nearby Cape Pteros (Πτεροϛ Ακρα—'of the wings') was mentioned by Herodotus, and during Roman times, Danube alluvium transformed ancient gulfs into the Razim lagoon system. For over 200 years, Sarichioi's Lipoveni have preserved their distinct Russian Orthodox traditions, language fragments, architectural style, and unmatched fishing expertise, creating Romania's most authentic window into Old Believer culture.",
+    "highlights": [
+      "Largest Lipoveni (Russian Old Believer) community in Romania",
+      "Stunning traditional architecture with intricate carved wooden details",
+      "Houses featuring traforated windows and sculpted frontisans",
+      "Distinctive golden thatched roofs crafted by local artisans",
+      "Historic fishing port with wooden piers and traditional boats",
+      "Located on Romania's largest lake—Razim (41,500 hectares)",
+      "Active Lipoveni cultural traditions, language, and Orthodox practices",
+      "Near Enisala Fortress ruins (8 km)—combine history with culture",
+      "Authentic multicultural heritage village",
+      "Boat excursions on vast Razim Lake",
+      "Traditional Lipoveni cuisine: fish, borscht, pickles, Russian bread",
+      "Photography paradise—colorful architecture and lake views"
+    ],
+    "rating": 4.6,
+    "reviewCount": 467,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Village accessible year-round by car. Best visited during daylight hours. Sunday mornings offer glimpse of traditional Orthodox services (observe respectfully from outside if not attending)."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "No entry fee to village. Boat excursions on Razim Lake: 50-100 RON per person. Accommodations and dining priced separately. Homestays available for cultural immersion."
+    },
+    "contact": {
+      "phone": "+40 240 566 100",
+      "email": "primaria@sarichioi.ro",
+      "website": "https://primariasarichioi.ro",
+      "address": "Sarichioi, Tulcea County"
+    },
+    "images": [
+      "https://www.turistulliber.ro/images/sarichioi-village.jpg"
+    ],
+    "accessibility": "Accessible by car from Tulcea (approx. 50 km on good roads). Village is relatively flat with wide streets suitable for walking. Limited wheelchair accessibility due to traditional architecture.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "2-4 hours",
+    "tags": [
+      "lipoveni",
+      "russian-old-believers",
+      "fishing",
+      "traditional-village",
+      "razim-lake",
+      "multicultural",
+      "architecture",
+      "cultural-heritage",
+      "authentic"
+    ]
+  },
+  {
+    "id": "sfantu-gheorghe-village-beach",
+    "name": "Sfântu Gheorghe Village & Beach",
+    "category": "nature",
+    "subcategories": [
+      "beach",
+      "village",
+      "fishing"
+    ],
+    "location": {
+      "lat": 44.8897,
+      "lng": 29.6039,
+      "address": "Sfântu Gheorghe, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "At the very edge of Romania, where Europe's second-longest river finally surrenders to the sea, Sfântu Gheorghe offers one of the continent's most extraordinary natural spectacles. This remote fishing village—accessible only by boat—sits at the mouth of the Sfântu Gheorghe branch, the only place on Earth where you can stand on shore and watch the mighty Danube flowing directly into the Black Sea. Stretching 14 kilometers along the coast, the village's wild beach remains gloriously undeveloped: fine golden sand, no crowds, no roads, no hotels blocking the view—just pristine shoreline where river meets sea in an eternal embrace. This is Romania's most beautiful secret beach, and one of its least accessible treasures.",
+    "history": "First documented in 1318, Sfântu Gheorghe has been a fishing community for over seven centuries, its fortunes tied to the river's generous harvests. The village became legendary as Romania's most important center for black caviar harvesting, where sturgeon—the 'royal fish' of the Danube—were once so plentiful that caviar was a fisherman's staple rather than a luxury. Though overfishing has made sturgeon rare and protected today, the village preserves its fishing traditions, including the preparation of Storceag—traditional sturgeon fish soup that carries the taste of centuries. The village name honors Saint George (Sfântu Gheorghe), patron saint of soldiers and fishermen. For generations, families here have lived by the water, their lives following the rhythms of tides, seasons, and the eternal flow of the Danube to the sea. Isolation has preserved Sfântu Gheorghe's authenticity: no mass tourism, no development rush—just fishermen, their boats, the beach, and the mesmerizing meeting of river and ocean.",
+    "highlights": [
+      "Only place to watch the Danube flowing directly into the Black Sea from shore",
+      "Spectacular 14 km wild, untouched beach—no development",
+      "Fine golden sand beaches stretching endlessly",
+      "Authentic fishing village preserving 700-year-old traditions",
+      "First mentioned historically in 1318",
+      "Romania's former black caviar capital—sturgeon fishing heritage",
+      "Famous traditional sturgeon fish soup (Storceag)",
+      "Quiet, crowd-free beach—true wilderness experience",
+      "Clear, clean waters ideal for swimming",
+      "Accessible only by boat—preserves pristine character",
+      "Stunning sunrises over the Black Sea",
+      "Perfect for digital detox and nature immersion",
+      "Bird-watching paradise at river-sea interface"
+    ],
+    "rating": 4.7,
+    "reviewCount": 1089,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Village and beach accessible year-round. Best swimming season May-September. Boat services more frequent in summer."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free access to beach and village. Boat transport from Tulcea (3-4 hours) or Murighiol (2 hours): 100-200 RON per person depending on operator and season. Accommodations priced separately."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "info@tusitulcea.ro",
+      "website": "https://www.greenvillage.ro",
+      "address": "Sfântu Gheorghe, Tulcea County"
+    },
+    "images": [
+      "https://www.greenvillage.ro/images/sfantu-gheorghe-beach.jpg"
+    ],
+    "accessibility": "Accessible by boat only from Tulcea or Murighiol. Beach is flat sand, easy to walk on, but no wheelchair-specific facilities. Village paths can be sandy and uneven.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-3 days",
+    "tags": [
+      "beach",
+      "village",
+      "fishing",
+      "wild-beach",
+      "black-sea",
+      "danube-mouth",
+      "caviar",
+      "traditional",
+      "pristine",
+      "remote",
+      "paradise"
+    ]
+  },
+  {
+    "id": "st-nicholas-cathedral-tulcea",
+    "name": "St. Nicholas Cathedral",
+    "category": "religious",
+    "subcategories": [
+      "orthodox",
+      "cathedral",
+      "church"
+    ],
+    "location": {
+      "lat": 45.1758,
+      "lng": 28.8014,
+      "address": "37 Progresului Street, Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "In the heart of Tulcea, where three streets converge, stands St. Nicholas Cathedral—the spiritual center of northern Dobrogea and seat of the Diocese of Tulcea. This magnificent Romanian Orthodox cathedral, dedicated to Saint Nicholas (patron of sailors, fishermen, and travelers—perfectly fitting for a Delta city), rises with distinctive Orthodox architecture: painted domes, elegant arches, and walls that have witnessed 160 years of prayers, celebrations, and community life. Built during Ottoman rule between 1862-1865, the cathedral stands as a testament to Romanian Orthodox perseverance—a Christian sanctuary constructed even as Muslim minarets dominated the skyline. The historic 1865 inscription at the entrance silently proclaims this achievement.",
+    "history": "The cathedral's story begins even earlier, with 18th-century Romanian refugees from Beștepe village who built a small wooden church on this site, maintaining Orthodox worship under Turkish rule. By the 1860s, Tulcea's growing Romanian population needed a grander spiritual home. In 1862, Metropolitan Dionisie of Durostorului laid the foundation stone for a proper cathedral—a bold act in Ottoman-controlled Dobrogea. Construction continued despite political tensions, and the church was completed in 1865, as the entrance inscription confirms. However, Ottoman authorities soon closed it, viewing the cathedral as a symbol of Romanian aspirations. It remained shuttered until November 8, 1887, when a determined group of Orthodox believers, led by the Greek Bishop of Dobrogea, successfully reopened it. Since then, St. Nicholas Cathedral has served continuously as Tulcea's primary Orthodox church, surviving two world wars, communist suppression, and regime changes. Today, as the seat of the Diocese of Tulcea, it remains the spiritual heart of the region, its bells calling the faithful as they have for nearly 160 years.",
+    "highlights": [
+      "Cathedral and episcopal seat of the Diocese of Tulcea",
+      "Built 1862-1865 during Ottoman rule—symbol of Romanian Orthodox resilience",
+      "Historic 1865 inscription preserved at entrance",
+      "Magnificent traditional Orthodox architecture with painted domes",
+      "Dedicated to Saint Nicholas—perfect patron for Delta city",
+      "Built on site of 18th-century refugee church",
+      "Dramatic history: closed by Ottomans, reopened 1887",
+      "Central location at major street junction in Tulcea",
+      "Active cathedral with daily services and diocesan activities",
+      "Important spiritual and cultural center for northern Dobrogea",
+      "Beautiful interior with traditional Orthodox iconography",
+      "160 years of continuous religious significance"
+    ],
+    "rating": 4.6,
+    "reviewCount": 456,
+    "schedule": {
+      "monday": "06:00 - 20:00",
+      "tuesday": "06:00 - 20:00",
+      "wednesday": "06:00 - 20:00",
+      "thursday": "06:00 - 20:00",
+      "friday": "06:00 - 20:00",
+      "saturday": "06:00 - 20:00",
+      "sunday": "06:00 - 20:00",
+      "notes": "Religious services held daily (morning and evening). Visitors welcome but should dress respectfully (covered shoulders and knees). Photography of exterior permitted; ask permission for interior."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free entry. Donations welcome to support cathedral maintenance and diocesan activities."
+    },
+    "contact": {
+      "phone": "+40 240 512 345",
+      "email": "catedrala@episcopia-tulcea.ro",
+      "website": "https://www.episcopia-tulcea.ro",
+      "address": "37 Progresului Street, Tulcea"
+    },
+    "images": [
+      "https://commons.wikimedia.org/wiki/Category:Saint_Nicholas_Orthodox_cathedral_in_Tulcea"
+    ],
+    "accessibility": "Ground floor and main worship area accessible. Some areas (upper galleries, side chapels) may be challenging for wheelchair users. Assistance available upon request.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "30 minutes - 1 hour",
+    "tags": [
+      "cathedral",
+      "orthodox",
+      "religious",
+      "church",
+      "historical",
+      "diocese",
+      "1865",
+      "ottoman-era",
+      "architecture"
+    ]
+  },
+  {
+    "id": "sulina-maritime-cemetery",
+    "name": "Sulina Maritime Cemetery",
+    "category": "historical",
+    "subcategories": [
+      "cemetery",
+      "multicultural",
+      "heritage"
+    ],
+    "location": {
+      "lat": 45.1578,
+      "lng": 29.6686,
+      "address": "2 km east of Sulina town center, towards the beach",
+      "region": "Tulcea"
+    },
+    "description": "A short walk from Sulina toward the Black Sea beach lies one of Europe's most extraordinary cemeteries—a silent testament to a vanished cosmopolitan world. The Sulina Maritime Cemetery is unlike any other: here, Romanian Orthodox lie beside Russian Orthodox and Greek Orthodox; Western European Catholics and Protestants rest near Jewish graves; Muslims occupy their own section—all within one funerary complex, all equal in death as they were neighbors in life. Gravestones bear inscriptions in a dozen languages—Romanian, Russian, Greek, English, French, German, Italian, Turkish, Hebrew—recording the names of Poles, Turks, Greeks, English merchants, German engineers, French diplomats, Italian sailors, Bulgarian workers, and countless others who came to Sulina during its golden age as an international port and never left.",
+    "history": "The cemetery grew during Sulina's extraordinary 19th and early 20th-century heyday, when the town hosted the European Danube Commission (1856-1939) and served as one of Europe's most important international ports. Sulina was then a true cosmopolitan city—dozens of nationalities living together, multiple languages spoken on every street, churches, synagogues, and mosques coexisting peacefully. When residents died—whether from old age, maritime accidents, or the terrible epidemics that periodically swept the port—they were buried here, in sections designated by faith but united in the shared cemetery. British sailors who died far from home rest in a row before the small chapel. The legendary 'Greek pirate'—whose real story is lost to time but whose tomb fascinates visitors—lies among captains and merchants. Each gravestone tells a story: a young French engineer who succumbed to fever, a Greek ship captain lost at sea, a Romanian fisherman, a Turkish merchant. Together, they record Sulina's remarkable multicultural harmony—a place where differences of faith, language, and nationality mattered less than shared humanity. When Sulina's golden age ended, the cemetery remained, preserving in stone the memory of Europe's most cosmopolitan Delta town.",
+    "highlights": [
+      "Unique multicultural cemetery—one of Europe's most diverse",
+      "Romanian, Russian, Greek Orthodox sections side by side",
+      "Jewish cemetery area with Hebrew inscriptions",
+      "Muslim burial section",
+      "Western European Catholic and Protestant graves",
+      "Gravestones in dozen+ languages (Romanian, Russian, Greek, English, French, German, Italian, Turkish, Hebrew)",
+      "British sailors' section near the chapel",
+      "Tomb of the legendary 'Greek pirate'",
+      "Window into Sulina's golden age cosmopolitanism (1856-1939)",
+      "Records of maritime tragedies and epidemic victims",
+      "Testament to religious tolerance and multicultural harmony",
+      "Fascinating gravestone inscriptions and stories"
+    ],
+    "rating": 4.5,
+    "reviewCount": 289,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Always accessible. Best visited during daylight hours for reading inscriptions. Bring water—little shade available. Respectful behavior essential."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Free entry. Donations for cemetery maintenance and restoration gratefully accepted."
+    },
+    "contact": {
+      "phone": "+40 240 543 111",
+      "email": "primaria.sulina@yahoo.com",
+      "website": "https://discover-sulina.com/en/sulina-cemetery/",
+      "address": "2 km east of Sulina, towards the beach"
+    },
+    "images": [
+      "https://discover-sulina.com/images/sulina-cemetery.jpg"
+    ],
+    "accessibility": "Accessible on foot (30-minute walk) or by bicycle from Sulina town center. Cemetery paths may be uneven or overgrown. Not wheelchair accessible. Sturdy walking shoes recommended.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "45 minutes - 1 hour",
+    "tags": [
+      "cemetery",
+      "multicultural",
+      "maritime",
+      "international",
+      "heritage",
+      "cosmopolitan",
+      "european-commission",
+      "historical",
+      "sulina",
+      "diverse"
+    ]
+  },
+  {
+    "id": "sulina-old-lighthouse",
+    "name": "Sulina Old Lighthouse Museum",
+    "category": "historical",
+    "subcategories": [
+      "lighthouse",
+      "museum",
+      "maritime"
+    ],
+    "location": {
+      "lat": 45.1550,
+      "lng": 29.6614,
+      "address": "Sulina, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Rising 17 meters above Sulina's flat landscape, the Old Lighthouse has watched over the Danube's mouth since 1870—a white sentinel that once guided countless ships safely to port. Completed during Sulina's golden age as an international harbor, this historic beacon was one of seven lighthouses ensuring safe navigation along the dangerous coast where Europe's greatest river meets the Black Sea. Its fixed white light swept across a 36-kilometer radius, visible far out to sea, offering hope to captains navigating through darkness and storms. Today, the lighthouse has traded its maritime duties for cultural ones, serving as a museum dedicated to Sulina's fascinating port history and to Eugeniu Botez (Jean Bart), the ship captain turned novelist who immortalized Delta life in literature. Climb the narrow spiral staircase to the top for spectacular 360-degree views over Sulina, the Danube, and the sea beyond.",
+    "history": "The lighthouse's story mirrors Sulina's own rise and fall. Built by the Ottoman Empire in the early 1800s, it was later upgraded and managed by the European Commission of the Danube—the international body that transformed Sulina from a sandbar-choked backwater into one of Europe's busiest ports between 1856 and 1939. The current lighthouse structure was completed in 1870, equipped with modern optics that projected its white light 36 kilometers across the water. Night after night, year after year, decade after decade, the lighthouse faithfully warned approaching vessels and guided them safely through the treacherous entrance to the Danube. Lighthouse keepers tended the flame through wars, storms, and peaceful nights, maintaining the beacon that represented safety, home, and civilization's edge. When modern navigation technology made the lighthouse obsolete, Sulina wisely preserved it as a museum, now honoring both the maritime heritage it served and the memory of Eugeniu Botez (pen name Jean Bart)—the ship captain who became Romania's greatest maritime author. Climbing to the top today, visitors see what generations of lighthouse keepers saw: Sulina spread below, the Danube meeting the sea, and endless horizons in every direction.",
+    "highlights": [
+      "Historic 17-meter lighthouse completed in 1870",
+      "Spectacular 360-degree panoramic views from observation deck",
+      "Highest point in Sulina—see the entire town and beyond",
+      "Museum dedicated to Eugeniu Botez (Jean Bart), legendary maritime author",
+      "Exhibition on Sulina's golden age as international port (1856-1939)",
+      "European Commission of the Danube heritage site",
+      "Original lighthouse mechanism and maritime artifacts",
+      "One of seven historic lighthouses that secured navigation",
+      "Original 36-kilometer light range preserved in exhibits",
+      "Views of Danube mouth, Black Sea, and town",
+      "Fascinating maritime and literary history combined",
+      "Climb the authentic spiral staircase to keeper's observation post"
+    ],
+    "rating": 4.4,
+    "reviewCount": 423,
+    "schedule": {
+      "monday": "Closed",
+      "tuesday": "10:00 - 18:00",
+      "wednesday": "10:00 - 18:00",
+      "thursday": "10:00 - 18:00",
+      "friday": "10:00 - 18:00",
+      "saturday": "10:00 - 18:00",
+      "sunday": "10:00 - 18:00",
+      "notes": "Open May to October (peak season). Limited or closed winter hours. Closed Mondays. Confirm hours before visiting. Best views on clear days."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "senior": 5,
+      "child": 5,
+      "notes": "Entry fee includes access to climb the lighthouse tower. Photography permitted."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "Sulina, Tulcea County"
+    },
+    "images": [
+      "https://discover-sulina.com/images/old-lighthouse.jpg"
+    ],
+    "accessibility": "Not accessible for wheelchair users due to narrow spiral staircase with many steps. Moderate physical fitness required to climb to observation deck. Ground-level museum exhibits accessible.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "45 minutes - 1 hour",
+    "tags": [
+      "lighthouse",
+      "museum",
+      "maritime",
+      "panoramic-views",
+      "historical",
+      "sulina",
+      "jean-bart",
+      "european-commission",
+      "architecture"
+    ]
+  },
+  {
+    "id": "traditional-fishing-village-tulcea",
+    "name": "Traditional Fishing Village Museum",
+    "category": "cultural",
+    "subcategories": [
+      "museum",
+      "ethnographic",
+      "traditional"
+    ],
+    "location": {
+      "lat": 45.1700,
+      "lng": 28.8200,
+      "address": "Outskirts of Tulcea, exit to Malcoci (direction Mahmudia-Murighiol)",
+      "region": "Tulcea"
+    },
+    "description": "Step back in time at Tulcea's Traditional Fishing Village, a remarkable 3-hectare living museum that recreates authentic Delta fishing life as it existed for centuries. Just outside Tulcea on the road toward Mahmudia, this unique complex transports visitors to a vanishing world: traditional Lipoveni and Romanian houses with carved wooden details, a working cherhana (fish processing shed) where catches were smoked and preserved, iconic windmills rotating in the breeze, and authentic structures showcasing the customs, crafts, and daily rhythms of Delta fishing communities. This isn't just a museum with exhibits behind glass—it's an immersive experience where traditional crafts are demonstrated, local cuisine is served in the village buffet, and the fishing heritage of the Danube Delta comes alive.",
+    "history": "By the early 21st century, traditional Delta fishing villages were disappearing—modernization, depopulation, and changing economics threatened centuries-old ways of life. Recognizing that an irreplaceable cultural heritage was vanishing, Tulcea authorities launched an ambitious project to preserve it. In December 2015, the Traditional Fishing Village opened as both a museum and cultural center, meticulously recreating authentic fishing settlement structures based on historical research and consultation with elder community members. Every building was constructed using traditional methods and materials: wooden houses with carved details exactly as Lipoveni and Romanian fishermen built them, a cherhana equipped with smoking racks and preservation equipment, windmills that actually work, and fishing equipment from earlier eras. A dedicated staff of 11 maintains the complex, demonstrates traditional crafts, and helps visitors understand how Delta communities lived, fished, and thrived for generations. The village serves multiple purposes: tourist attraction, educational resource for schools, cultural preservation project, and living memorial to the fishing traditions that defined Dobrogea for centuries.",
+    "highlights": [
+      "3-hectare authentic fishing village complex—living museum experience",
+      "Traditional Lipoveni and Romanian houses with period-accurate details",
+      "Working cherhana (traditional fish processing and smoking shed)",
+      "Operational windmills demonstrating traditional grain milling",
+      "Village buffet serving authentic Delta cuisine and fish dishes",
+      "Live demonstrations of traditional crafts and fishing techniques",
+      "Traditional fishing equipment and boat displays",
+      "Authentic architecture using historical construction methods",
+      "Educational programs about Delta fishing heritage",
+      "Opened 2015 as major cultural preservation project",
+      "Immersive experience—not just exhibits, but living traditions",
+      "Perfect introduction to Delta culture before visiting real villages",
+      "Easily accessible from Tulcea (outskirts, on Mahmudia road)"
+    ],
+    "rating": 4.5,
+    "reviewCount": 342,
+    "schedule": {
+      "monday": "09:00 - 18:00",
+      "tuesday": "09:00 - 18:00",
+      "wednesday": "09:00 - 18:00",
+      "thursday": "09:00 - 18:00",
+      "friday": "09:00 - 18:00",
+      "saturday": "09:00 - 18:00",
+      "sunday": "09:00 - 18:00",
+      "notes": "May have extended hours (until 20:00 or 21:00) during summer peak season. Special events and craft demonstrations on weekends. Confirm hours before visiting."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 15,
+      "student": 10,
+      "senior": 10,
+      "child": 8,
+      "notes": "Group discounts available for 10+ visitors. Traditional food experiences in village buffet priced separately. Special packages combining entry with meal available."
+    },
+    "contact": {
+      "phone": "+40 240 519 000",
+      "email": "info@primaria-tulcea.ro",
+      "website": "https://danubedelta.org/en/traditional-fishing-village-in-tulcea/",
+      "address": "Outskirts of Tulcea, towards Mahmudia"
+    },
+    "images": [
+      "https://www.tusitulcea.ro/images/traditional-fishing-village.jpg"
+    ],
+    "accessibility": "Accessible by car or taxi from Tulcea center (5-10 minutes). Mostly flat terrain with packed earth paths. Partially wheelchair accessible (main areas yes, some traditional buildings have steps). Parking available.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "fishing-village",
+      "traditional",
+      "museum",
+      "ethnographic",
+      "crafts",
+      "windmills",
+      "cherhana",
+      "living-museum",
+      "cultural-heritage",
+      "delta-life"
+    ]
+  },
+  {
     "id": "tulcea-aquarium-danube-delta-museum",
     "name": "Danube Delta Eco-Tourism Museum Center (The Aquarium)",
     "category": "museum",
@@ -350,6 +2317,84 @@
       "education",
       "family-friendly",
       "largest-in-romania"
+    ]
+  },
+  {
+    "id": "tulcea-art-museum",
+    "name": "Tulcea Art Museum (Pasha's Manor House)",
+    "category": "museum",
+    "subcategories": [
+      "art",
+      "historical-building",
+      "paintings"
+    ],
+    "location": {
+      "lat": 45.1750,
+      "lng": 28.8050,
+      "address": "2 Grigore Antipa Street, Tulcea, 820017",
+      "region": "Tulcea"
+    },
+    "description": "Where Ottoman grandeur meets Romanian artistry, the Tulcea Art Museum occupies one of the city's most beautiful historic buildings—the neoclassical Pasha's Manor House, built 1863-1865 as the Administrative Palace of the Tulcea Sanjak. This elegant structure, which once housed Ottoman pashas governing Dobrogea, now celebrates Romanian artistic achievement with remarkable collections spanning paintings, sculptures, icons, graphics, and decorative arts. The museum's crown jewel is its collection of 14 works by Victor Brauner, the Romanian-born surrealist master whose visionary paintings earned him international acclaim in Paris. Walking through these historic halls where Ottoman administrators once conducted affairs of state, visitors now encounter masterpieces by Romanian artists—a perfect architectural metaphor for Dobrogea's transformation from Ottoman province to Romanian heartland.",
+    "history": "The building's story begins in 1863-1865, during the waning years of Ottoman control over Dobrogea. As Tulcea rose to become the sanjak capital, Ottoman authorities commissioned this neoclassical palace—ironically adopting Western European architectural style—to serve as the pasha's residence and administrative headquarters for the mutasarrıfate (district). The structure's elegant proportions, classical details, and commanding presence announced Ottoman authority and administrative sophistication. After Romania gained Dobrogea in 1878, the building transitioned to Romanian administrative use, shedding its Ottoman function but retaining its architectural dignity. In the 20th century, recognizing both the building's historic significance and its suitability for displaying art, authorities converted the Pasha's Manor House into an art museum. The transformation was fitting: a symbol of Ottoman rule repurposed to celebrate Romanian culture. Today, the museum houses important collections including significant works by Victor Brauner (1903-1966), the Romanian surrealist who fled to Paris and became a major figure in the surrealist movement. The museum also displays works by other Romanian masters, Orthodox icons reflecting the region's spiritual heritage, decorative arts, and Oriental pieces that acknowledge Dobrogea's multicultural past. The building itself remains a work of art—beautifully preserved neoclassical architecture that transports visitors to 1860s Tulcea.",
+    "highlights": [
+      "Historic Pasha's Manor House (1863-1865)—Ottoman-era neoclassical palace",
+      "Remarkable collection of 14 works by Victor Brauner, Romanian surrealist master",
+      "Works by prominent Romanian artists and masters",
+      "Stunning neoclassical architectural monument",
+      "Elegant historic interiors with period details",
+      "Collections spanning paintings, sculptures, and icons",
+      "Orthodox religious art and icons",
+      "Oriental and decorative art collections acknowledging multicultural heritage",
+      "Etching plates and graphics collection",
+      "Beautiful setting for art appreciation—historic palace atmosphere",
+      "Central location in Tulcea on Grigore Antipa Street",
+      "Perfect combination of architectural and artistic heritage"
+    ],
+    "rating": 4.5,
+    "reviewCount": 524,
+    "schedule": {
+      "monday": "Closed",
+      "tuesday": "10:00 - 18:00",
+      "wednesday": "10:00 - 18:00",
+      "thursday": "10:00 - 18:00",
+      "friday": "10:00 - 18:00",
+      "saturday": "10:00 - 18:00",
+      "sunday": "10:00 - 18:00",
+      "notes": "Closed Mondays. Last entry 30 minutes before closing (17:30). May have extended hours during special exhibitions."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "senior": 5,
+      "child": 5,
+      "notes": "Free entry for children under 7. Photography permitted without flash. Audio guides may be available for additional fee."
+    },
+    "contact": {
+      "phone": "+40 240 513 249",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "2 Grigore Antipa Street, Tulcea, 820017"
+    },
+    "images": [
+      "https://www.icemtl.ro/images/art-museum-tulcea.jpg"
+    ],
+    "accessibility": "Ground floor wheelchair accessible with assistance. Upper floor galleries may have limited accessibility (stairs). Staff available to assist visitors with mobility needs.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "museum",
+      "art",
+      "ottoman",
+      "pasha",
+      "neoclassical",
+      "victor-brauner",
+      "paintings",
+      "historic-building",
+      "architecture",
+      "surrealism"
     ]
   }
 ]

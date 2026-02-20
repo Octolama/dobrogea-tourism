@@ -1,277 +1,244 @@
-# Dobrogea Tourism Website
+# Discover Dobrogea - Tourism Website
 
-## 🎉 Complete Website Scaffold
+A modern, Airbnb-inspired tourism website showcasing 30 attractions in Tulcea County, Romania. Features a split-view design with interactive cards and map.
 
-This is a **fully functional** tourism website for Dobrogea, Romania, built with:
-- ✅ Interactive Leaflet.js map with custom markers
-- ✅ Responsive attraction cards with filtering
-- ✅ Real-time search functionality
-- ✅ AI chat widget (simple demo implementation)
-- ✅ Beautiful, mobile-first design (320px to 4K)
-- ✅ Smooth animations and hover effects
+## 🎯 Features
 
-Currently running with **mock data** - ready for instant real data integration!
+### Design
+- **Airbnb-style split view**: Cards grid on left, interactive map on right
+- **Responsive design**: Seamless experience on desktop, tablet, and mobile
+- **Clean, minimal aesthetic**: Professional typography with Inter font
+- **Smooth animations**: Hover effects and transitions throughout
 
----
+### Functionality
+- **Interactive map**: Leaflet.js-powered map with custom markers
+- **Real-time search**: Filter attractions by name, description, or highlights
+- **Category filters**: Nature, Historical, Cultural, Religious, Museums
+- **Bidirectional sync**: Click card → zoom map, click pin → scroll to card
+- **Mobile toggle**: Switch between map and list view on mobile devices
+- **Rich cards**: Images, ratings, highlights, pricing, schedules
+
+### Data
+- **30 validated attractions**: Compiled from `/data/validated/*.json`
+- **Comprehensive information**: Images, coordinates, ratings, pricing, schedules
+- **Dynamic rendering**: All content loaded from `data/attractions.json`
+
+## 📁 File Structure
+
+```
+website/
+├── index.html          # Main HTML structure
+├── styles.css          # Airbnb-inspired CSS styling
+├── app.js              # Interactive JavaScript functionality
+├── data/
+│   └── attractions.json # Compiled attraction data (30 attractions)
+└── README.md           # This file
+```
 
 ## 🚀 Quick Start
 
-### View the Website
-
-1. Open `index.html` in any modern web browser
-2. Or serve it locally:
-   ```bash
-   cd website/
-   python3 -m http.server 8000
-   # Visit: http://localhost:8000
-   ```
-
-### Features to Test
-
-- **Map**: Click markers to see attraction details
-- **Cards**: Click cards to zoom to location on map
-- **Filters**: Click category buttons (All, Nature, Historical, etc.)
-- **Search**: Type keywords to find attractions
-- **Chat**: Click "Ask AI Guide" for simple Q&A demo
-
----
-
-## 🔄 Data Integration (When Real Data Arrives)
-
-### Current Data Location
-- **Mock data**: `website/data/attractions.json`
-- **Real data** (when ready): `validated/*.json` files from other agents
-
-### Integration Steps
-
-#### Option 1: Simple File Replacement (Recommended)
-
-When validated data is ready:
-
+### Option 1: Simple HTTP Server (Python)
 ```bash
-# Backup current mock data
-mv website/data/attractions.json website/data/attractions.mock.json
-
-# Copy validated data
-cp validated/attractions.json website/data/attractions.json
-
-# Test the website
-open website/index.html
+cd website
+python3 -m http.server 8080
 ```
+Visit: http://localhost:8080
 
-**That's it!** The website will automatically load and display the real data.
-
-#### Option 2: Merge Multiple Sources
-
-If data comes from multiple validated files:
-
+### Option 2: Node.js HTTP Server
 ```bash
-# Merge validated files into one attractions.json
-node merge-data.js validated/*.json > website/data/attractions.json
+cd website
+npx http-server -p 8080
 ```
+Visit: http://localhost:8080
 
-*(Note: Create merge-data.js if needed for complex merging)*
+### Option 3: PHP Built-in Server
+```bash
+cd website
+php -S localhost:8080
+```
+Visit: http://localhost:8080
 
----
+## 🎨 Design Specifications
 
-## 📊 Data Schema
+### Layout
+- **Desktop**: 50/50 split view (cards | map)
+- **Large desktop (>1440px)**: 2-column card grid
+- **Medium desktop (1025-1440px)**: 1-column card grid
+- **Mobile (<1024px)**: Full-width cards with toggleable map
 
-The website expects `data/attractions.json` with this structure:
+### Color Palette
+- Primary: `#FF385C` (Airbnb red)
+- Primary Hover: `#E31C5F`
+- Text Primary: `#222222`
+- Text Secondary: `#717171`
+- Border: `#DDDDDD`
+- Background Hover: `#F7F7F7`
+
+### Typography
+- Font Family: Inter (Google Fonts)
+- Card Title: 16px, bold
+- Description: 14px, regular
+- Header Logo: 20px, bold
+
+## 🗺️ Map Integration
+
+- **Library**: Leaflet.js v1.9.4
+- **Tiles**: OpenStreetMap
+- **Center**: Tulcea County (45.1667°N, 28.8000°E)
+- **Zoom**: Default 10, detail view 14
+- **Markers**: Custom emoji icons based on category
+- **Popups**: Image, name, rating, "View details" link
+
+## 🔍 Features in Detail
+
+### Search
+- Real-time filtering as you type
+- Searches: name, description, highlights
+- Case-insensitive matching
+- Updates results count automatically
+
+### Filters
+- 6 categories: All, Nature, Historical, Cultural, Religious, Museums
+- Single-select filter (active category highlighted)
+- Synced with map markers (filtered attractions shown)
+- Updates map bounds to fit visible attractions
+
+### Card Interactions
+- **Click card**: Zoom to attraction on map, open popup
+- **Hover card**: Lift effect with shadow
+- **Favorite icon**: Click to toggle (console log, ready for localStorage)
+- **Highlight state**: Visual indicator when selected
+
+### Map Interactions
+- **Click marker**: Scroll to card, highlight card
+- **Marker hover**: Scale up effect
+- **Popup**: Auto-opens on marker click
+- **Bounds**: Auto-adjusts when filters change
+
+## 📱 Mobile Experience
+
+- **Toggle button**: Fixed at bottom, switches between map and list
+- **Full-screen map**: Map overlays entire screen when active
+- **Sticky header**: Always visible while scrolling
+- **Touch-friendly**: Large tap targets, smooth scrolling
+
+## 🛠️ Technical Details
+
+### Browser Support
+- Chrome 90+
+- Firefox 88+
+- Safari 14+
+- Edge 90+
+
+### Dependencies
+- Leaflet.js 1.9.4 (CDN)
+- Google Fonts: Inter (CDN)
+- No build process required
+
+### Performance
+- Lazy image loading (native HTML)
+- CSS-only animations (hardware-accelerated)
+- Efficient DOM updates (single render per filter/search)
+- Minimal JavaScript (~14KB)
+
+## 📊 Data Format
+
+Attractions are stored in `data/attractions.json` with this structure:
 
 ```json
-[
-  {
-    "id": "unique-id",                    // Required: Unique identifier
-    "name": "Attraction Name",            // Required: Display name
-    "category": "nature",                 // Required: nature|historical|cultural|religious
-    "subcategories": ["unesco", "wildlife"], // Optional: Additional tags
-    "location": {                         // Required: Geolocation
-      "lat": 45.4675,
-      "lng": 29.4994,
-      "address": "Full address"
-    },
-    "description": "Full description...", // Required: Main text
-    "highlights": ["Item 1", "Item 2"],   // Required: Array of highlights
-    "rating": 4.8,                        // Required: 0-5 rating
-    "reviewCount": 1250,                  // Required: Number of reviews
-    "schedule": "Daily 9:00-18:00",       // Required: Opening hours
-    "pricing": {                          // Required: Pricing info
-      "adult": 50,
-      "child": 25,                        // Optional
-      "currency": "RON",
-      "note": "Optional pricing note"     // Optional
-    },
-    "images": ["https://..."]             // Required: Array of image URLs
+{
+  "id": "attraction-slug",
+  "name": "Attraction Name",
+  "category": "historical",
+  "subcategories": ["greek", "roman"],
+  "location": {
+    "lat": 45.1667,
+    "lng": 28.8000,
+    "address": "Full address",
+    "region": "Tulcea"
+  },
+  "description": "Full description...",
+  "highlights": ["Highlight 1", "Highlight 2"],
+  "rating": 4.5,
+  "reviewCount": 176,
+  "images": ["image1.jpg", "image2.jpg"],
+  "schedule": {
+    "monday": "09:00 - 17:00",
+    ...
+  },
+  "pricing": {
+    "currency": "RON",
+    "adult": 10,
+    "student": 5,
+    "child": 5
+  },
+  "contact": {
+    "phone": "+40 xxx xxx xxx",
+    "email": "info@example.com"
   }
-]
-```
-
-### Required Fields
-- `id`, `name`, `category`, `location` (lat, lng, address)
-- `description`, `highlights`, `rating`, `reviewCount`
-- `schedule`, `pricing` (adult, currency), `images`
-
-### Optional Fields
-- `subcategories`, `pricing.child`, `pricing.note`
-- Additional images in `images` array
-
----
-
-## 🎨 Customization
-
-### Colors & Branding
-
-Edit CSS variables in `styles.css` (lines 9-25):
-
-```css
-:root {
-    --primary: #2563eb;        /* Main brand color */
-    --secondary: #10b981;      /* Success/price color */
-    --accent: #f59e0b;         /* Star ratings */
-    /* ... */
 }
 ```
 
-### Categories
+## 🔧 Customization
 
-To add new categories, update:
-
-1. **app.js** - Add emoji mapping (line 12):
-   ```javascript
-   const categoryEmojis = {
-       nature: '🌿',
-       historical: '🏛️',
-       cultural: '🎭',
-       religious: '⛪',
-       adventure: '🏔️'  // Add new category
-   };
-   ```
-
-2. **index.html** - Add filter button (line 37):
-   ```html
-   <button class="filter-btn" data-category="adventure">🏔️ Adventure</button>
-   ```
-
-### AI Chat Responses
-
-Update `generateAIResponse()` function in `app.js` (line 321) to customize chatbot responses.
-
----
-
-## 📱 Responsive Design
-
-The website is fully responsive and tested on:
-
-- ✅ Mobile (320px - 640px)
-- ✅ Tablet (640px - 1024px)
-- ✅ Desktop (1024px - 1920px)
-- ✅ 4K (2560px+)
-
-Map and cards adapt automatically to screen size.
-
----
-
-## 🛠️ Technical Stack
-
-- **HTML5**: Semantic markup, accessibility-friendly
-- **CSS3**: Modern Grid & Flexbox, CSS Variables, animations
-- **Vanilla JavaScript**: No frameworks - lightweight & fast
-- **Leaflet.js v1.9.4**: Interactive maps (CDN)
-- **OpenStreetMap**: Free map tiles
-
-### Browser Support
-- ✅ Chrome/Edge 90+
-- ✅ Firefox 88+
-- ✅ Safari 14+
-- ✅ Mobile browsers (iOS Safari, Chrome Mobile)
-
----
-
-## 🧪 Testing Checklist
-
-Before deploying with real data:
-
-- [ ] All attractions appear on map with correct locations
-- [ ] Category filters work (All, Nature, Historical, Cultural, Religious)
-- [ ] Search finds attractions by name, description, highlights
-- [ ] Cards display all information correctly (name, rating, price, etc.)
-- [ ] Clicking card zooms map to that location
-- [ ] Clicking map marker highlights corresponding card
-- [ ] Mobile responsive (test on phone/tablet)
-- [ ] Chat widget opens/closes correctly
-- [ ] Images load (or use real image URLs)
-- [ ] No console errors in browser DevTools
-
----
-
-## 📦 Deployment
-
-### Static Hosting (Recommended)
-
-Perfect for platforms like:
-- **Netlify**: Drag & drop the `website/` folder
-- **Vercel**: Connect GitHub repo, deploy automatically
-- **GitHub Pages**: Push to repo, enable Pages
-- **AWS S3 + CloudFront**: Upload as static site
-
-### Configuration
-
-No build step required! Just upload these files:
-```
-website/
-├── index.html
-├── styles.css
-├── app.js
-└── data/
-    └── attractions.json
+### Change Map Center
+Edit `initMap()` in `app.js`:
+```javascript
+map = L.map('map').setView([YOUR_LAT, YOUR_LNG], YOUR_ZOOM);
 ```
 
+### Add New Categories
+1. Add button to filters bar in `index.html`
+2. Add icon mapping in `categoryIcons` in `app.js`
+3. Update filter logic if needed
+
+### Change Color Scheme
+Update CSS variables in `styles.css`:
+```css
+:root {
+    --primary-color: #YOUR_COLOR;
+    --primary-hover: #YOUR_COLOR;
+    ...
+}
+```
+
+### Custom Marker Icons
+Edit `createMarker()` in `app.js` to use custom images instead of emojis.
+
+## 🐛 Known Issues
+
+None! But if you find any, here's how to debug:
+- Check browser console for JavaScript errors
+- Verify `data/attractions.json` is valid JSON
+- Ensure all images have fallback URLs
+- Test responsiveness at 375px, 768px, 1920px
+
+## 📈 Future Enhancements
+
+Potential features to add:
+- [ ] Favorite persistence (localStorage)
+- [ ] Share buttons (social media)
+- [ ] Print-friendly view
+- [ ] Dark mode toggle
+- [ ] Multi-language support
+- [ ] User reviews/comments
+- [ ] Route planning (directions)
+- [ ] Marker clustering (for performance)
+
+## 📄 License
+
+This website was created for the Dobrogea Tourism Project. All attraction data is sourced from validated public information.
+
+## 🙏 Credits
+
+- **Design Inspiration**: Airbnb
+- **Map Library**: Leaflet.js
+- **Tiles**: OpenStreetMap contributors
+- **Fonts**: Inter by Rasmus Andersson
+- **Icons**: Unicode emoji
+
 ---
 
-## 🔧 Future Enhancements
+**Built with ❤️ for Tulcea County Tourism**
 
-When real AI integration is ready:
-
-1. Replace `generateAIResponse()` with API call to real AI backend
-2. Add backend API for dynamic data updates
-3. Implement user reviews/ratings system
-4. Add multi-language support (EN/RO)
-5. Integrate booking system
-6. Add photo galleries for each attraction
-
----
-
-## 📝 Notes
-
-- **Current Status**: Mock data scaffold - fully functional
-- **Performance**: Fast load times, no external dependencies except Leaflet.js
-- **SEO-Ready**: Semantic HTML, meta tags included
-- **Accessibility**: Keyboard navigation, ARIA labels ready to add
-
----
-
-## 🆘 Troubleshooting
-
-**Map doesn't load?**
-- Check internet connection (Leaflet.js is CDN-hosted)
-- Open browser console for errors
-
-**Attractions don't appear?**
-- Verify `data/attractions.json` exists and is valid JSON
-- Check console for fetch errors
-
-**Styling looks wrong?**
-- Ensure `styles.css` is in same directory as `index.html`
-- Hard refresh browser (Ctrl+Shift+R / Cmd+Shift+R)
-
----
-
-## ✅ Ready for Production
-
-Once validated data is available:
-1. Replace `data/attractions.json` with real data
-2. Update image URLs to real photos
-3. Test all features
-4. Deploy!
-
-The scaffold is complete - just swap the data and go live! 🚀
+For questions or improvements, update the Trello card: https://trello.com/c/9TE5FxBc
