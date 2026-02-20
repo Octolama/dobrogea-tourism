@@ -1,0 +1,355 @@
+[
+  {
+    "id": "danube-delta-biosphere-reserve",
+    "name": "Danube Delta Biosphere Reserve",
+    "category": "nature",
+    "subcategories": [
+      "unesco",
+      "wildlife",
+      "birdwatching"
+    ],
+    "location": {
+      "lat": 45.1675,
+      "lng": 29.4994,
+      "address": "Danube Delta, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Step into Europe's largest remaining natural wetland—a UNESCO Biosphere Reserve where the mighty Danube River creates one of the continent's most spectacular natural wonders. Spanning 2,200 square miles, this pristine delta is an ever-shifting mosaic of rivers, canals, marshes, tree-fringed lakes, and floating reed islands. It's a living masterpiece where water and land dance together in perfect harmony.",
+    "history": "Born from over 10,000 years of geological artistry, the Danube Delta continues its remarkable growth as 68 million tons of sediment arrive annually from the river's ancient journey. Recognized as a UNESCO World Heritage Site in 1991 and designated a Biosphere Reserve in 1992, this delta stands as a testament to nature's enduring creativity and the importance of preservation.",
+    "highlights": [
+      "Over 300 bird species including majestic white pelicans and rare Dalmatian pelicans",
+      "Third largest biodiversity hotspot in the world with 5,500+ flora and fauna species",
+      "Home to 60% of the world's pygmy cormorant population",
+      "World's largest continuous reed bed expanse covering 625,000 acres",
+      "Enchanting maze of waterways, lakes, and mysterious floating reed islands",
+      "60 fish species including the legendary Danube sturgeon"
+    ],
+    "rating": 4.9,
+    "reviewCount": 3250,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Permits required to enter the reserve. Best visited during daylight hours for safety and optimal wildlife viewing."
+    },
+    "pricing": {
+      "currency": "RON",
+      "dayPermit": 5,
+      "weekPermit": 15,
+      "carAccessPermit": 10,
+      "boatAccessPermit": 20,
+      "notes": "Separate permits required for fishing or hunting. Recreational fishing permits are complimentary."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "arbdd@ddbra.ro",
+      "website": "https://ddbra.ro",
+      "address": "Str. Portului 34 A, Tulcea"
+    },
+    "images": [
+      "https://romaniatourism.com/images/danube-delta-pelicans.jpg"
+    ],
+    "accessibility": "Boat access required for most areas. Floating hotels and guided boat tours are available for visitors with mobility challenges, ensuring everyone can experience this natural wonder.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "2-4 days",
+    "tags": [
+      "unesco",
+      "nature",
+      "wildlife",
+      "birdwatching",
+      "boats",
+      "wetlands",
+      "pelicans"
+    ]
+  },
+  {
+    "id": "enisala-fortress",
+    "name": "Enisala Medieval Fortress",
+    "category": "historical",
+    "subcategories": [
+      "medieval",
+      "fortress",
+      "castle"
+    ],
+    "location": {
+      "lat": 44.9958,
+      "lng": 28.8625,
+      "address": "Enisala, Sarichioi commune, Tulcea County",
+      "region": "Tulcea"
+    },
+    "description": "Perched dramatically atop a limestone hill overlooking the shimmering expanse of Razim and Babadag lakes, Enisala Medieval Fortress stands as Dobrogea's sole surviving medieval citadel. Built in the 14th century by ambitious Genoese merchants who controlled Black Sea trade routes, this commanding fortress tells tales of strategic power and ancient commerce from its windswept heights.",
+    "history": "Constructed during the second half of the 14th century, the fortress was woven into Wallachia's defensive network under the legendary reign of Mircea the Old. As Turkish domination swept north of the Danube in the late 15th century and coastal sand bars reshaped the landscape, the fortress was reluctantly abandoned. Today, it stands as the only medieval fortification remaining in Dobrogea—a silent guardian watching over centuries of history.",
+    "highlights": [
+      "Dobrogea's only surviving medieval citadel",
+      "Strategic hilltop command post with breathtaking panoramic vistas",
+      "Stunning views sweeping across Razim and Babadag lakes",
+      "Authentic 14th-century Genoese military architecture",
+      "Imposing walls and bastions standing 5-10 meters high",
+      "Irregular polygonal design that follows the natural contours of the land",
+      "Immersive 360-degree virtual tour available for planning your visit"
+    ],
+    "rating": 4.6,
+    "reviewCount": 734,
+    "schedule": {
+      "monday": "Closed",
+      "tuesday": "09:00 - 17:00",
+      "wednesday": "09:00 - 17:00",
+      "thursday": "09:00 - 17:00",
+      "friday": "09:00 - 17:00",
+      "saturday": "09:00 - 17:00",
+      "sunday": "09:00 - 17:00",
+      "notes": "Closed on Mondays. Extended summer hours may be available—the sunset views are spectacular!"
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 20,
+      "student": 5,
+      "senior": 10,
+      "child": 5,
+      "professionalPhotoShooting": 100,
+      "professionalVideoShooting": 500,
+      "notes": "Combined ticket with preserved Peasant household: 12 RON (adults). The fortress is a photographer's dream!"
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro/enisala-medieval-fortress/",
+      "address": "Enisala, Sarichioi commune"
+    },
+    "images": [
+      "https://www.icemtl.ro/wp-content/uploads/enisala-fortress.jpg"
+    ],
+    "accessibility": "Limited accessibility for wheelchair users due to the hilltop location and authentic medieval stone paths. The climb is steep but rewarding—wear comfortable shoes.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "fortress",
+      "medieval",
+      "castle",
+      "genoese",
+      "historical",
+      "panoramic-views",
+      "dobrogea"
+    ]
+  },
+  {
+    "id": "letea-forest",
+    "name": "Letea Forest",
+    "category": "nature",
+    "subcategories": [
+      "forest",
+      "wildlife",
+      "horses"
+    ],
+    "location": {
+      "lat": 45.34,
+      "lng": 29.537,
+      "address": "Danube Delta, between Sulina and Chilia branches",
+      "region": "Tulcea"
+    },
+    "description": "Enter a realm where ancient oaks draped in tropical lianas create an enchanted landscape unlike anywhere else in Europe. Letea Forest, Romania's oldest nature reserve, is the continent's northernmost subtropical forest—a magical 2,825-hectare wonderland where Mediterranean climbing plants give the woodland an almost jungle-like atmosphere. Wild horses roam freely through this primeval forest, and trees that have stood for over 500 years whisper secrets of the ages.",
+    "history": "In 1938, when the Romanian Council of Ministers declared this extraordinary forest a nature reserve through Decision No. 645, they laid the foundation for what would become the Danube Delta Biosphere Reserve. International recognition as a UNESCO Biosphere Reserve followed in 1992, honoring this precious ecosystem that has remained virtually unchanged for millennia.",
+    "highlights": [
+      "Romania's oldest nature reserve, protected since 1938",
+      "Europe's northernmost subtropical forest—a botanical marvel",
+      "Legendary wild Danube Delta horses roaming free",
+      "Ancient sentinel trees over 500 years old",
+      "Rare tropical creeper Periploca graeca weaving through the canopy",
+      "Extraordinary biodiversity with approximately 1,600 insect species",
+      "Majestic oak, black poplar, elm, and ash trees draped in mystical lianas",
+      "Sun-drenched sand dunes alive with tortoises and lizards"
+    ],
+    "rating": 4.7,
+    "reviewCount": 892,
+    "schedule": {
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours",
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "notes": "Accessible only by boat from Periprava village. Guided tours strongly recommended for the best experience and to spot wild horses."
+    },
+    "pricing": {
+      "currency": "RON",
+      "notes": "Danube Delta Biosphere Reserve permit required (5 RON/day or 15 RON/week). Boat tour costs vary by operator, typically 150-300 RON per person including guide."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "arbdd@ddbra.ro",
+      "website": "https://ddbra.ro",
+      "address": "Accessible via Periprava village"
+    },
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/letea-forest.jpg"
+    ],
+    "accessibility": "Accessible only by boat, adding to the adventure. Not suitable for visitors with severe mobility limitations. Forest paths are natural and uneven—embrace the wild experience.",
+    "bestSeason": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "averageVisitDuration": "4-6 hours",
+    "tags": [
+      "nature",
+      "forest",
+      "wildlife",
+      "horses",
+      "unesco",
+      "oldest-reserve",
+      "subtropical"
+    ]
+  },
+  {
+    "id": "museum-history-archaeology-tulcea",
+    "name": "Museum of History and Archaeology Tulcea",
+    "category": "museum",
+    "subcategories": [
+      "history",
+      "archaeology",
+      "roman"
+    ],
+    "location": {
+      "lat": 45.1796,
+      "lng": 28.8036,
+      "address": "Str. Gloriei, Tulcea, 820243",
+      "region": "Tulcea"
+    },
+    "description": "Stand where Roman legions once stood. Built upon the ruins of the ancient fortress Aegyssus, this remarkable museum showcases the rich archaeological tapestry of Northern Dobrudja. As a cornerstone of the Gavrilă Simion Eco-Museum Research Institute, it houses treasures that span millennia—from Geto-Dacian artifacts to Roman military relics—bringing ancient civilizations vividly to life.",
+    "history": "The museum's journey began in 1975 when archaeologists opened the permanent exhibition on the hallowed ground of ancient Aegyssus. Over five decades of dedicated research and curation, it has evolved into one of Romania's most important archaeological institutions, safeguarding over 90,000 precious artifacts that tell the story of civilizations that once flourished along the Danube.",
+    "highlights": [
+      "Built on the authentic ruins of ancient Aegyssus fortress",
+      "Over 90,000 meticulously curated archaeological artifacts",
+      "Exceptional Roman and Geto-Dacian historical collections",
+      "Comprehensive Northern Dobrudja archaeological research center",
+      "Two exhibition pavilions showcasing different eras",
+      "Publisher of the prestigious scientific journal Peuce"
+    ],
+    "rating": 4.3,
+    "reviewCount": 485,
+    "schedule": {
+      "monday": "Closed",
+      "tuesday": "10:00 - 18:00",
+      "wednesday": "10:00 - 18:00",
+      "thursday": "10:00 - 18:00",
+      "friday": "10:00 - 18:00",
+      "saturday": "10:00 - 18:00",
+      "sunday": "10:00 - 18:00",
+      "notes": "Closed on Mondays. Last entry 30 minutes before closing—give yourself time to explore."
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 10,
+      "student": 5,
+      "senior": 5,
+      "child": 5,
+      "notes": "Free entry for children under 7. Photography permitted without flash to protect artifacts."
+    },
+    "contact": {
+      "phone": "+40 240 516 343",
+      "email": "office@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "Str. Gloriei, Tulcea, 820243"
+    },
+    "images": [
+      "https://www.icemtl.ro/wp-content/uploads/muzeul-istorie-arheologie.jpg"
+    ],
+    "accessibility": "Partially accessible for wheelchair users. Some outdoor fortress areas on the hill may present challenges, but the main exhibitions are accessible.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "museum",
+      "history",
+      "archaeology",
+      "roman",
+      "aegyssus",
+      "fortress"
+    ]
+  },
+  {
+    "id": "tulcea-aquarium-danube-delta-museum",
+    "name": "Danube Delta Eco-Tourism Museum Center (The Aquarium)",
+    "category": "museum",
+    "subcategories": [
+      "aquarium",
+      "nature",
+      "education"
+    ],
+    "location": {
+      "lat": 45.1783,
+      "lng": 28.8048,
+      "address": "Str. Portului, Tulcea",
+      "region": "Tulcea"
+    },
+    "description": "Dive into Romania's largest aquarium—a stunning underwater journey through the Danube Delta's aquatic wonders. This state-of-the-art facility, one of Eastern Europe's most impressive, holds 150 tons of crystal-clear water teeming with life. From ancient sturgeon gliding through underwater tunnels to vibrant reef fish and coral displays, every corner reveals the extraordinary biodiversity of the delta's hidden depths.",
+    "history": "Born from a visionary 2009 collaboration between Romania and Ukraine, this modern aquarium was designed to celebrate and educate visitors about the Danube Delta's unique ecosystem. Since opening its doors, it has captivated over a million visitors with its immersive approach to marine education and conservation.",
+    "highlights": [
+      "Romania's largest aquarium and one of Eastern Europe's finest",
+      "Massive 150-ton water capacity creating stunning habitats",
+      "24 native fish species from the Danube Delta ecosystem",
+      "23 species of colorful reef fish and living corals",
+      "Mesmerizing cylindrical aquarium for 360-degree viewing",
+      "Walk-through underwater tunnel with majestic sturgeon and mysterious eels",
+      "Interactive exhibits bringing the Danube Delta ecosystem to life",
+      "Modern, cutting-edge facility opened in 2009"
+    ],
+    "rating": 4.5,
+    "reviewCount": 1156,
+    "schedule": {
+      "monday": "10:00 - 18:00",
+      "tuesday": "10:00 - 18:00",
+      "wednesday": "10:00 - 18:00",
+      "thursday": "10:00 - 18:00",
+      "friday": "10:00 - 18:00",
+      "saturday": "10:00 - 18:00",
+      "sunday": "10:00 - 18:00",
+      "notes": "Open daily year-round. Extended hours possible during summer season—perfect for hot days!"
+    },
+    "pricing": {
+      "currency": "RON",
+      "adult": 15,
+      "student": 10,
+      "senior": 10,
+      "child": 8,
+      "notes": "Free entry for children under 6. Combined tickets with other museum sections available for a full day of exploration."
+    },
+    "contact": {
+      "phone": "+40 240 518 924",
+      "email": "info@icemtl.ro",
+      "website": "https://www.icemtl.ro",
+      "address": "Str. Portului, Tulcea"
+    },
+    "images": [
+      "https://www.icemtl.ro/wp-content/uploads/aquarium-tulcea.jpg"
+    ],
+    "accessibility": "Fully accessible for wheelchair users. Modern facility with ramps, elevators, and thoughtful design ensuring everyone can enjoy the underwater experience.",
+    "bestSeason": [
+      "all-year"
+    ],
+    "averageVisitDuration": "1-2 hours",
+    "tags": [
+      "aquarium",
+      "museum",
+      "fish",
+      "sturgeon",
+      "education",
+      "family-friendly",
+      "largest-in-romania"
+    ]
+  }
+]

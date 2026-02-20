@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the hidden gems of Dobrogea, Romania - from the Danube Delta to ancient fortresses">
+    <title>Explore Dobrogea - Discover Romania's Hidden Treasure</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin=""/>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+            crossorigin=""></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">🏛️ Discover Dobrogea</h1>
+                <p class="tagline">Romania's Hidden Treasure - Where History Meets Nature</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Controls Section -->
+            <section class="controls-section">
+                <div class="search-wrapper">
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        class="search-input" 
+                        placeholder="🔍 Search attractions..."
+                        autocomplete="off"
+                    >
+                </div>
+                
+                <div class="filter-wrapper">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="nature">🌿 Nature</button>
+                    <button class="filter-btn" data-category="historical">🏛️ Historical</button>
+                    <button class="filter-btn" data-category="cultural">🎭 Cultural</button>
+                    <button class="filter-btn" data-category="religious">⛪ Religious</button>
+                </div>
+            </section>
+
+            <!-- Map and Cards Layout -->
+            <div class="content-grid">
+                <!-- Interactive Map -->
+                <section class="map-section">
+                    <div id="map" class="map-container"></div>
+                    <div class="map-legend">
+                        <h4>Map Legend</h4>
+                        <div class="legend-item">
+                            <span class="legend-marker nature">🌿</span>
+                            <span>Nature</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker historical">🏛️</span>
+                            <span>Historical</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker cultural">🎭</span>
+                            <span>Cultural</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker religious">⛪</span>
+                            <span>Religious</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Attractions Cards -->
+                <section class="attractions-section">
+                    <div class="section-header">
+                        <h2>Featured Attractions</h2>
+                        <p class="results-count" id="results-count">Loading...</p>
+                    </div>
+                    <div id="attractions-grid" class="attractions-grid">
+                        <!-- Cards will be dynamically inserted here -->
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- AI Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" id="chat-toggle">
+            <span class="chat-icon">💬</span>
+            <span class="chat-text">Ask AI Guide</span>
+        </button>
+        
+        <div class="chat-panel" id="chat-panel">
+            <div class="chat-header">
+                <h3>🤖 AI Travel Guide</h3>
+                <button class="chat-close" id="chat-close">×</button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-messages" id="chat-messages">
+                    <div class="chat-message bot">
+                        <p>Hello! 👋 I'm your AI guide for Dobrogea. Ask me anything about attractions, history, or travel tips!</p>
+                    </div>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input 
+                        type="text" 
+                        id="chat-input" 
+                        class="chat-input" 
+                        placeholder="Type your question..."
+                        autocomplete="off"
+                    >
+                    <button class="chat-send" id="chat-send">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Discover Dobrogea. Built with ❤️ for exploring Romania's treasures.</p>
+            <p class="footer-note">Mock data - Ready for real attraction data integration</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
